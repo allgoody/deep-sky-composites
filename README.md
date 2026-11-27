@@ -1,0 +1,30 @@
+# Deep-sky colour composites
+
+Colour images of nebulae and other deep-sky objects, built from the public black-and-white exposures of the Hubble and James Webb space telescopes (and, later, ESO telescopes). Each image comes with the data it was made from, the colour given to each filter, and its known defects.
+
+The list of images is in [catalogue.md](catalogue.md). Each object has its own folder in `objects/`.
+
+## How the images are made
+
+Telescope cameras record brightness only, through one filter at a time. A colour image is made by combining several of those exposures.
+
+- **One display colour per filter, in wavelength order:** the shortest wavelength is shown bluest, the longest reddest. A narrow filter records the light of one gas (for example oxygen at 501 nm), so each colour in the picture stands for something real. Each object's README says which.
+- **All colour comes from the exposures.** Nothing is painted. No colour is invented for a single grey image, and no AI colourisation or AI upscaling is used. No detail is added.
+- **Cleaning removes only the instrument:** cosmic-ray hits, detector gaps, seams and banding, saturated star cores, the telescope's glow around bright stars. Nothing in the sky is removed.
+- **Each image was compared with the observatory's own published picture of the same data,** at full size. Where ours differs or has defects, the README says so.
+
+Colours in these images are a choice, as they are in the observatories' press images: another palette would be just as valid, as long as each filter keeps one colour.
+
+## What is in an object's folder
+
+| File | What it is |
+|---|---|
+| `README.md` | telescope, instrument, programme number and lead scientist, observation date, the filters and the colour given to each, how it was made, the published image it was compared with, known defects |
+| `<telescope>-<what>.png` | the full-resolution image |
+| `preview-<...>.jpg` | a small version for browsing |
+
+## Credit and licence
+
+- The credit wording for each archive is in [CREDITS.md](CREDITS.md). The data credit in an object's README must be kept with the image.
+- The licence for our processing is stated in [LICENSE.md](LICENSE.md).
+- These are **not official images** of NASA, ESA, CSA, STScI or ESO, and those organisations do not endorse them.
