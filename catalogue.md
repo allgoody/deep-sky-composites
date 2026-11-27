@@ -6,6 +6,7 @@ Built by the workshop's `tools/publish.py`; do not edit by hand.
 |---|---|---|---|---|
 | [Butterfly Nebula (NGC 6302): our colour composite](objects/butterfly/README.md) | [hubble-6-filters.png](objects/butterfly/hubble-6-filters.png) | 3,672 × 4,052 | 10.2 MB | [preview](objects/butterfly/preview-hubble-6-filters.jpg) |
 | [Lion Nebula (NGC 2392, formerly called the Eskimo Nebula) — our colour composite](objects/eskimo/README.md) | [webb-nircam-6-filters.png](objects/eskimo/webb-nircam-6-filters.png) | 3,455 × 3,455 | 4.0 MB | [preview](objects/eskimo/preview-webb-nircam-6-filters.jpg) |
+| [Helix Nebula (NGC 7293) — our colour composite](objects/helix/README.md) | [webb-nircam-6-filters.png](objects/helix/webb-nircam-6-filters.png) | 11,124 × 8,056 | 77.2 MB | [preview](objects/helix/preview-webb-nircam-6-filters.jpg) |
 | [Little Dumbbell Nebula (M76) — our colour composite](objects/little-dumbbell/README.md) | [hubble-5-filters-mosaic.png](objects/little-dumbbell/hubble-5-filters-mosaic.png) | 7,578 × 4,782 | 30.4 MB | [preview](objects/little-dumbbell/preview-hubble-5-filters-mosaic.jpg) |
 | [NGC 2440 — our colour composite](objects/ngc-2440/README.md) | [webb-nircam.png](objects/ngc-2440/webb-nircam.png) | 3,296 × 3,256 | 6.2 MB | [preview](objects/ngc-2440/preview-webb-nircam.jpg) |
 | [NGC 2899 — our colour composite](objects/ngc-2899/README.md) | [hubble-6-filters.png](objects/ngc-2899/hubble-6-filters.png) | 3,780 × 3,780 | 12.3 MB | [preview](objects/ngc-2899/preview-hubble-6-filters.jpg) |
