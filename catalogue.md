@@ -5,6 +5,7 @@ Built by the workshop's `tools/publish.py`; do not edit by hand.
 | Object | Image | Size, px | File | Preview |
 |---|---|---|---|---|
 | [Butterfly Nebula (NGC 6302): our colour composite](objects/butterfly/README.md) | [hubble-6-filters.png](objects/butterfly/hubble-6-filters.png) | 3,672 × 4,052 | 10.2 MB | [preview](objects/butterfly/preview-hubble-6-filters.jpg) |
+| [Little Dumbbell Nebula (M76) — our colour composite](objects/little-dumbbell/README.md) | [hubble-5-filters-mosaic.png](objects/little-dumbbell/hubble-5-filters-mosaic.png) | 7,578 × 4,782 | 30.4 MB | [preview](objects/little-dumbbell/preview-hubble-5-filters-mosaic.jpg) |
 | [NGC 2899 — our colour composite](objects/ngc-2899/README.md) | [hubble-6-filters.png](objects/ngc-2899/hubble-6-filters.png) | 3,780 × 3,780 | 12.3 MB | [preview](objects/ngc-2899/preview-hubble-6-filters.jpg) |
 | [Spiral Planetary Nebula (NGC 5189): our colour composite](objects/ngc-5189/README.md) | [hubble-5-filters.png](objects/ngc-5189/hubble-5-filters.png) | 3,964 × 3,979 | 18.0 MB | [preview](objects/ngc-5189/preview-hubble-5-filters.jpg) |
 | [NGC 6072 — our colour composite](objects/ngc-6072/README.md) | [webb-nircam-6-filters.png](objects/ngc-6072/webb-nircam-6-filters.png) | 4,323 × 4,495 | 15.9 MB | [preview](objects/ngc-6072/preview-webb-nircam-6-filters.jpg) |
