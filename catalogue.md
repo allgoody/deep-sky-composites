@@ -4,5 +4,12 @@ Built by the workshop's `tools/publish.py`; do not edit by hand.
 
 | Object | Image | Size, px | File | Preview |
 |---|---|---|---|---|
+| [Butterfly Nebula (NGC 6302): our colour composite](objects/butterfly/README.md) | [hubble-6-filters.png](objects/butterfly/hubble-6-filters.png) | 3,672 × 4,052 | 10.2 MB | [preview](objects/butterfly/preview-hubble-6-filters.jpg) |
+| [NGC 2899 — our colour composite](objects/ngc-2899/README.md) | [hubble-6-filters.png](objects/ngc-2899/hubble-6-filters.png) | 3,780 × 3,780 | 12.3 MB | [preview](objects/ngc-2899/preview-hubble-6-filters.jpg) |
+| [Spiral Planetary Nebula (NGC 5189): our colour composite](objects/ngc-5189/README.md) | [hubble-5-filters.png](objects/ngc-5189/hubble-5-filters.png) | 3,964 × 3,979 | 18.0 MB | [preview](objects/ngc-5189/preview-hubble-5-filters.jpg) |
+| [PMR 1 ("Exposed Cranium Nebula"): our colour composite](objects/pmr-1/README.md) | [webb-nircam.png](objects/pmr-1/webb-nircam.png) | 4,330 × 4,537 | 19.4 MB | [preview](objects/pmr-1/preview-webb-nircam.jpg) |
+| [Red Spider Nebula (NGC 6537) — our colour composite](objects/red-spider/README.md) | [webb-nircam.png](objects/red-spider/webb-nircam.png) | 4,671 × 4,752 | 32.5 MB | [preview](objects/red-spider/preview-webb-nircam.jpg) |
 | [Ring Nebula (M57) — our colour composites](objects/ring-nebula/README.md) | [hubble-5-filters.png](objects/ring-nebula/hubble-5-filters.png) | 3,400 × 3,400 | 6.3 MB | [preview](objects/ring-nebula/preview-hubble-5-filters.jpg) |
 | [Ring Nebula (M57) — our colour composites](objects/ring-nebula/README.md) | [webb-nircam.png](objects/ring-nebula/webb-nircam.png) | 4,097 × 4,156 | 18.4 MB | [preview](objects/ring-nebula/preview-webb-nircam.jpg) |
+| [Southern Crab Nebula (Hen 2-104): our colour composite](objects/southern-crab/README.md) | [hubble-6-filters.png](objects/southern-crab/hubble-6-filters.png) | 2,080 × 2,440 | 2.2 MB | [preview](objects/southern-crab/preview-hubble-6-filters.jpg) |
+| [Southern Ring Nebula (NGC 3132) — our colour composite](objects/southern-ring/README.md) | [webb-nircam-6-filters.png](objects/southern-ring/webb-nircam-6-filters.png) | 4,723 × 4,399 | 11.8 MB | [preview](objects/southern-ring/preview-webb-nircam-6-filters.jpg) |
