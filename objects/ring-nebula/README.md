@@ -47,7 +47,11 @@ To use one in an episode, copy the PNG into the episode's `src-images/` and put 
 
 ## Credit line
 
-Not yet settled. Before the first use in a video, open the MAST pages of programmes 12309 and 1558 and the two published images' pages, and write the credit line here (data credit as the archive asks for it, plus "processing: ours"). Programme numbers and PIs above were read from MAST on 2026-11-26.
+- **Hubble image, short:** `Data: NASA/ESA Hubble Space Telescope, programme 12309 (PI C. R. O’Dell), from MAST/STScI. Processing: allgoody.`
+- **Webb image, short:** `Data: NASA/ESA/CSA James Webb Space Telescope, programme 1558 (PI M. J. Barlow), from MAST/STScI. Processing: allgoody.`
+- **Long forms:** as in `CREDITS.md` of the public repository (`../deep-sky-composites/CREDITS.md` from the workshop), with these programme numbers.
+
+Programme numbers and PIs were read from MAST on 2026-11-26. The wording follows `research/data-terms.md` in the workshop.
 
 ## Other versions, not committed
 
