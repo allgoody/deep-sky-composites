@@ -2,6 +2,13 @@
 
 > Published from our private workshop repository. Script names and paths such as `tools/...` and `objects/...` in this file refer to that repository; the method is described in this repository's README.
 
+## Release files
+
+Not kept in git; attached to this repository's releases.
+
+- **Filter layers (hubble):** release file `ring-nebula-hubble-layers.zip` (31 MB). Each filter's stretched image as its own grey picture on the master's pixel grid, with a JSON file giving each filter's colour and level and the finishing steps, so the image can be rebuilt filter by filter.
+- **Filter layers (webb):** release file `ring-nebula-webb-layers.zip` (87 MB). Each filter's stretched image as its own grey picture on the master's pixel grid, with a JSON file giving each filter's colour and level and the finishing steps, so the image can be rebuilt filter by filter.
+
 Two approved masters, built from public archive exposures with the scripts in `../../tools/` (workflow: `../../README.md`). Each filter has one display colour, in wavelength order; all colour comes from adding the exposures. Processing: ours, 2026-11-26.
 
 To use one in an episode, copy the PNG into the episode's `src-images/` and put the details below into the research sheet and `description.md`.
@@ -47,8 +54,8 @@ To use one in an episode, copy the PNG into the episode's `src-images/` and put 
 
 ## Credit line
 
-- **Hubble image, short:** `Data: NASA/ESA Hubble Space Telescope, programme 12309 (PI C. R. O’Dell), from MAST/STScI. Processing: allgoody.`
-- **Webb image, short:** `Data: NASA/ESA/CSA James Webb Space Telescope, programme 1558 (PI M. J. Barlow), from MAST/STScI. Processing: allgoody.`
+- **Hubble image, short:** `Data: NASA/ESA Hubble Space Telescope, programme 12309 (PI C. R. O’Dell), from MAST/STScI. Processing: Mind Margins.`
+- **Webb image, short:** `Data: NASA/ESA/CSA James Webb Space Telescope, programme 1558 (PI M. J. Barlow), from MAST/STScI. Processing: Mind Margins.`
 - **Long forms:** as in `CREDITS.md` of the public repository (`../deep-sky-composites/CREDITS.md` from the workshop), with these programme numbers.
 
 Programme numbers and PIs were read from MAST on 2026-11-26. The wording follows `research/data-terms.md` in the workshop.

@@ -13,6 +13,8 @@ Telescope cameras record brightness only, through one filter at a time. A colour
 - **Cleaning removes only the instrument:** cosmic-ray hits, detector gaps, seams and banding, saturated star cores, the telescope's glow around bright stars. Nothing in the sky is removed.
 - **Each image was compared with the observatory's own published picture of the same data,** at full size. Where ours differs or has defects, the README says so.
 
+The processing scripts were written with Claude, an AI model by Anthropic, and every image was checked against the observatory’s published picture.
+
 Colours in these images are a choice, as they are in the observatories' press images: another palette would be just as valid, as long as each filter keeps one colour.
 
 ## What is in an object's folder
@@ -22,6 +24,8 @@ Colours in these images are a choice, as they are in the observatories' press im
 | `README.md` | telescope, instrument, programme number and lead scientist, observation date, the filters and the colour given to each, how it was made, the published image it was compared with, known defects |
 | `<telescope>-<what>.png` | the full-resolution image |
 | `preview-<...>.jpg` | a small version for browsing |
+
+Large files are not kept in git. They are attached to this repository’s releases and listed in each object’s README: the filter layers of each image (one grey picture per filter, with the colours and steps to rebuild the image from them), and the full-size version of any image over 100 MB.
 
 ## Credit and licence
 

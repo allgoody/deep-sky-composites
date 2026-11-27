@@ -2,7 +2,7 @@
 
 ## Our processing: CC0 1.0 (public domain dedication)
 
-To the extent possible under law, **allgoody** has waived all copyright and related rights to the processing in the images of this repository: the colour composites, the previews, and the text of this repository.
+To the extent possible under law, **allgoody, publishing as Mind Margins,** has waived all copyright and related rights to the processing in the images of this repository: the colour composites, the previews, and the text of this repository.
 
 You may copy, change, distribute and use the images, including for commercial purposes, without asking permission.
 
