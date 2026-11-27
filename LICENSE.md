@@ -1,5 +1,25 @@
 # Licence
 
-**Not yet chosen.** Until the owner of this repository chooses a licence and replaces this file, no licence is granted for the processing in these images.
+## Our processing: CC0 1.0 (public domain dedication)
 
-The underlying data is not ours to license: Hubble and Webb data from MAST are in the public domain (CC0), and ESO data are © ESO under CC BY 4.0. See [CREDITS.md](CREDITS.md).
+To the extent possible under law, **allgoody** has waived all copyright and related rights to the processing in the images of this repository: the colour composites, the previews, and the text of this repository.
+
+You may copy, change, distribute and use the images, including for commercial purposes, without asking permission.
+
+- Summary: https://creativecommons.org/publicdomain/zero/1.0/
+- Legal text: https://creativecommons.org/publicdomain/zero/1.0/legalcode
+
+## The data the images are made from
+
+- **Hubble and Webb data** come from the MAST archive and are in the public domain (CC0). No condition applies.
+- **ESO data** are © ESO and licensed under CC BY 4.0. An image made from ESO data is **not** free of conditions: the ESO credit given in that image's README must be kept with it. Each such image says so in its README.
+
+The data credit for each image is in its object folder; the wording is in [CREDITS.md](CREDITS.md).
+
+## A request, not a condition
+
+If you use an image from here, a mention of this repository and of the telescope's data credit is appreciated.
+
+## Not official images
+
+These are not official images of NASA, ESA, CSA, STScI or ESO, and those organisations do not endorse them.

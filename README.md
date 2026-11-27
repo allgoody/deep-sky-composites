@@ -26,5 +26,5 @@ Colours in these images are a choice, as they are in the observatories' press im
 ## Credit and licence
 
 - The credit wording for each archive is in [CREDITS.md](CREDITS.md). The data credit in an object's README must be kept with the image.
-- The licence for our processing is stated in [LICENSE.md](LICENSE.md).
+- Our processing is dedicated to the public domain (CC0 1.0): use the images freely, including commercially. Images made from ESO data must keep the ESO credit. Details: [LICENSE.md](LICENSE.md).
 - These are **not official images** of NASA, ESA, CSA, STScI or ESO, and those organisations do not endorse them.
