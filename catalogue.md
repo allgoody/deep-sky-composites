@@ -5,6 +5,7 @@ Built by the workshop's `tools/publish.py`; do not edit by hand.
 | Object | Image | Size, px | File | Preview |
 |---|---|---|---|---|
 | [Butterfly Nebula (NGC 6302): our colour composite](objects/butterfly/README.md) | [hubble-6-filters.png](objects/butterfly/hubble-6-filters.png) | 3,672 × 4,052 | 10.2 MB | [preview](objects/butterfly/preview-hubble-6-filters.jpg) |
+| [Cosmic Cliffs in the Carina Nebula (NGC 3324) — our Webb NIRCam colour composite](objects/cosmic-cliffs/README.md) | [webb-nircam-6-filters.png](objects/cosmic-cliffs/webb-nircam-6-filters.png) | 7,680 × 4,402 | 38.1 MB | [preview](objects/cosmic-cliffs/preview-webb-nircam-6-filters.jpg) |
 | [Lion Nebula (NGC 2392, formerly called the Eskimo Nebula) — our colour composite](objects/eskimo/README.md) | [webb-nircam-6-filters.png](objects/eskimo/webb-nircam-6-filters.png) | 3,455 × 3,455 | 4.0 MB | [preview](objects/eskimo/preview-webb-nircam-6-filters.jpg) |
 | [Helix Nebula (NGC 7293) — our colour composite](objects/helix/README.md) | [webb-nircam-6-filters.png](objects/helix/webb-nircam-6-filters.png) | 11,124 × 8,056 | 77.2 MB | [preview](objects/helix/preview-webb-nircam-6-filters.jpg) |
 | [Little Dumbbell Nebula (M76) — our colour composite](objects/little-dumbbell/README.md) | [hubble-5-filters-mosaic.png](objects/little-dumbbell/hubble-5-filters-mosaic.png) | 7,578 × 4,782 | 30.4 MB | [preview](objects/little-dumbbell/preview-hubble-5-filters-mosaic.jpg) |
