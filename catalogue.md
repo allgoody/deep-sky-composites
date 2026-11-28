@@ -4,6 +4,7 @@ Built by the workshop's `tools/publish.py`; do not edit by hand.
 
 | Object | Image | Size, px | File | Preview |
 |---|---|---|---|---|
+| [Bubble Nebula (NGC 7635) — our Hubble colour composite](objects/bubble-nebula/README.md) | [hubble-3-filters-mosaic.png](objects/bubble-nebula/hubble-3-filters-mosaic.png) | 7,680 × 7,288 | 96.6 MB | [preview](objects/bubble-nebula/preview-hubble-3-filters-mosaic.jpg) |
 | [Butterfly Nebula (NGC 6302): our colour composite](objects/butterfly/README.md) | [hubble-6-filters.png](objects/butterfly/hubble-6-filters.png) | 3,672 × 4,052 | 10.2 MB | [preview](objects/butterfly/preview-hubble-6-filters.jpg) |
 | [Cosmic Cliffs in the Carina Nebula (NGC 3324) — our Webb NIRCam colour composite](objects/cosmic-cliffs/README.md) | [webb-nircam-6-filters.png](objects/cosmic-cliffs/webb-nircam-6-filters.png) | 7,680 × 4,402 | 38.1 MB | [preview](objects/cosmic-cliffs/preview-webb-nircam-6-filters.jpg) |
 | [Lion Nebula (NGC 2392, formerly called the Eskimo Nebula) — our colour composite](objects/eskimo/README.md) | [webb-nircam-6-filters.png](objects/eskimo/webb-nircam-6-filters.png) | 3,455 × 3,455 | 4.0 MB | [preview](objects/eskimo/preview-webb-nircam-6-filters.jpg) |
