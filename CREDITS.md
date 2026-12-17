@@ -14,13 +14,26 @@ The processing is credited to **Mind Margins**, the YouTube channel these images
 - **Short:** `Data: NASA/ESA/CSA James Webb Space Telescope, programme <number> (PI <name>), from MAST/STScI. Processing: Mind Margins.`
 - **Long:** "Based on observations made with the NASA/ESA/CSA James Webb Space Telescope. The data were obtained from the Mikulski Archive for Space Telescopes at the Space Telescope Science Institute, which is operated by the Association of Universities for Research in Astronomy, Inc., under NASA contract NAS5-03127 for JWST. These observations are associated with program #<number>. Colour composite and processing: Mind Margins."
 
+## Euclid (ESA)
+
+Read on 2026-12-17 from [Euclid credits and DOI](https://www.cosmos.esa.int/web/euclid/ero-credits).
+
+- **Short:** `Data from ESA/Euclid/Euclid Consortium/NASA/ERO2024 (doi:10.57780/esa-qmocze3). Processing: Mind Margins.`
+- **Terms:** "The Euclid ERO data are open and free to use, provided credit is given to 'ESA/Euclid/Euclid Consortium/NASA/ERO2024'." For images made with other processing than ESA's, the page asks for "Data from ESA/Euclid/Euclid Consortium/NASA/ERO2024." The DOI of the release is https://doi.org/10.57780/esa-qmocze3.
+- Only the Early Release Observations. Euclid's Q2 data are CC BY-NC 3.0 IGO: no composites from them.
+
+## Hubble high-level science products
+
+- **Short:** `Data: NASA/ESA Hubble Space Telescope, proposal <number> (PI <name>); <product> high-level science product (<authors> <year>), from MAST/STScI. Processing: Mind Margins.`
+- High-level science products made by the community are CC BY 4.0 on MAST: usable "without restriction, provided that the product providers (i.e., the creators and MAST) are acknowledged in published works" ([MAST Data Use](https://archive.stsci.edu/publishing/data-use)). Used for the Horsehead (Hubble Heritage, Mack et al. 2013, https://archive.stsci.edu/prepds/heritage/horsehead/).
+
 ## ESO
 
 - **Short:** `Data: ESO, programme <ID> (<survey or PI>). Processing: Mind Margins. CC BY 4.0`
 - **Long:** "Based on data obtained from the ESO Science Archive Facility with DOI https://doi.org/10.18727/archive/<NNN>, from observations collected at the European Southern Observatory under ESO programme <ID>. The data are © ESO, licensed CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: colour composite and processing by Mind Margins."
 
-## For all three
+## For all
 
-- Hubble and Webb data from MAST are in the public domain (CC0). ESO data are © ESO under CC BY 4.0, so the ESO credit must stay with any image made from them.
-- A credit must never make a composite look like the observatory's own picture: no bare "Credit: NASA/ESA" or "Credit: ESO".
+- Hubble and Webb data from MAST are in the public domain (CC0); MAST's high-level science products are CC BY 4.0. ESO data are © ESO under CC BY 4.0. Euclid ERO data are free to use with ESA's credit. So the ESO, Euclid and high-level-product credits must stay with any image made from them.
+- A credit must never make a composite look like the observatory's own picture: no bare "Credit: NASA/ESA", "Credit: ESA" or "Credit: ESO".
 - No agency logos, and nothing that suggests an agency endorses these images.
