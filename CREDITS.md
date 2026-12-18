@@ -22,6 +22,10 @@ Read on 2026-12-17 from [Euclid credits and DOI](https://www.cosmos.esa.int/web/
 - **Terms:** "The Euclid ERO data are open and free to use, provided credit is given to 'ESA/Euclid/Euclid Consortium/NASA/ERO2024'." For images made with other processing than ESA's, the page asks for "Data from ESA/Euclid/Euclid Consortium/NASA/ERO2024." The DOI of the release is https://doi.org/10.57780/esa-qmocze3.
 - Only the Early Release Observations. Euclid's Q2 data are CC BY-NC 3.0 IGO: no composites from them.
 
+## Whirlpool Galaxy and the first 100 poster
+
+The [Whirlpool composite](objects/m51/README.md) and its tile on the [poster](first-100/README.md) use the [M51 science mosaics](https://archive.stsci.edu/prepds/m51/) by S. Beckwith (STScI) and the Hubble Heritage Team (STScI/AURA), NASA/ESA Hubble programme 10452, via MAST/STScI. Mind Margins aligned, cropped, cleaned and combined the four filters in colour. The source mosaics are [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+
 ## Hubble high-level science products
 
 - **Short:** `Data: NASA/ESA Hubble Space Telescope, proposal <number> (PI <name>); <product> high-level science product (<authors> <year>), from MAST/STScI. Processing: Mind Margins.`

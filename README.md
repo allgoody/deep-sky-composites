@@ -6,6 +6,12 @@ The list of images is in [catalogue.md](catalogue.md). Each object has its own f
 
 The [M63 artistic supplements](objects/m63/README.md#ai-generated-artwork-and-flyby) include an AI-generated wide view and a simulated 4K flight. The catalogue and the processing method below cover the observational composites only.
 
+## The first 100
+
+[![100 deep-sky composites arranged in a ten-by-ten grid](first-100/Deep-Sky-100-preview.jpg)](first-100/Deep-Sky-100.jpg)
+
+[Full-resolution poster](first-100/Deep-Sky-100.jpg) / [Numbered image index and credits](first-100/README.md) / [Whirlpool Galaxy, number 100](objects/m51/README.md)
+
 ## How the images are made
 
 Telescope cameras record brightness only, through one filter at a time. A colour image is made by combining several of those exposures.
