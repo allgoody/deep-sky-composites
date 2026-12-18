@@ -4,7 +4,10 @@ Built by the workshop's `tools/publish.py`; do not edit by hand.
 
 | Object | Image | Size, px | File | Preview |
 |---|---|---|---|---|
+| [3C 58, optical filaments](objects/3c-58/README.md) | [hubble-2-filters-mosaic.png](objects/3c-58/hubble-2-filters-mosaic.png) | 5,300 × 3,376 | 11.0 MB | [preview](objects/3c-58/preview-hubble-2-filters-mosaic.jpg) |
 | [AG Carinae](objects/ag-carinae/README.md) | [hubble-4-filters.png](objects/ag-carinae/hubble-4-filters.png) | 1,856 × 1,952 | 3.0 MB | [preview](objects/ag-carinae/preview-hubble-4-filters.jpg) |
+| [Ant Nebula (Menzel 3)](objects/ant-nebula/README.md) | [hubble-6-filters.png](objects/ant-nebula/hubble-6-filters.png) | 2,144 × 1,416 | 1.7 MB | [preview](objects/ant-nebula/preview-hubble-6-filters.jpg) |
+| [Antennae Galaxies (NGC 4038 and NGC 4039)](objects/antennae/README.md) | [hubble-4-filters.png](objects/antennae/hubble-4-filters.png) | 3,840 × 3,800 | 21.3 MB | [preview](objects/antennae/preview-hubble-4-filters.jpg) |
 | [Bubble Nebula (NGC 7635) — our Hubble colour composite](objects/bubble-nebula/README.md) | [hubble-3-filters-mosaic.png](objects/bubble-nebula/hubble-3-filters-mosaic.png) | 7,680 × 7,288 | 96.6 MB | [preview](objects/bubble-nebula/preview-hubble-3-filters-mosaic.jpg) |
 | [Butterfly Nebula (NGC 6302): our colour composite](objects/butterfly/README.md) | [hubble-6-filters.png](objects/butterfly/hubble-6-filters.png) | 3,672 × 4,052 | 10.2 MB | [preview](objects/butterfly/preview-hubble-6-filters.jpg) |
 | [Cassiopeia A — Webb NIRCam](objects/cassiopeia-a/README.md) | [webb-nircam-3-filters.png](objects/cassiopeia-a/webb-nircam-3-filters.png) | 5,536 × 4,432 | 35.5 MB | [preview](objects/cassiopeia-a/preview-webb-nircam-3-filters.jpg) |
@@ -48,7 +51,10 @@ Built by the workshop's `tools/publish.py`; do not edit by hand.
 | [Red Spider Nebula (NGC 6537) — our colour composite](objects/red-spider/README.md) | [webb-nircam.png](objects/red-spider/webb-nircam.png) | 4,671 × 4,752 | 32.5 MB | [preview](objects/red-spider/preview-webb-nircam.jpg) |
 | [Ring Nebula (M57) — our colour composites](objects/ring-nebula/README.md) | [hubble-5-filters.png](objects/ring-nebula/hubble-5-filters.png) | 3,400 × 3,400 | 6.3 MB | [preview](objects/ring-nebula/preview-hubble-5-filters.jpg) |
 | [Ring Nebula (M57) — our colour composites](objects/ring-nebula/README.md) | [webb-nircam.png](objects/ring-nebula/webb-nircam.png) | 4,097 × 4,156 | 18.4 MB | [preview](objects/ring-nebula/preview-webb-nircam.jpg) |
+| [Saturn Nebula (NGC 7009)](objects/saturn-nebula/README.md) | [hubble-3-filters.png](objects/saturn-nebula/hubble-3-filters.png) | 1,440 × 810 | 0.6 MB | [preview](objects/saturn-nebula/preview-hubble-3-filters.jpg) |
 | [Sharpless 2-106 (S106) — Hubble](objects/sh2-106/README.md) | [hubble-3-filters.png](objects/sh2-106/hubble-3-filters.png) | 3,728 × 3,040 | 12.5 MB | [preview](objects/sh2-106/preview-hubble-3-filters.jpg) |
+| [SN 1006, northwest shock front](objects/sn-1006/README.md) | [hubble-4-filters.png](objects/sn-1006/hubble-4-filters.png) | 2,560 × 1,440 | 1.3 MB | [preview](objects/sn-1006/preview-hubble-4-filters.jpg) |
+| [SNR 0509-67.5 in the Large Magellanic Cloud](objects/snr-0509-67.5/README.md) | [hubble-4-filters.png](objects/snr-0509-67.5/hubble-4-filters.png) | 1,856 × 1,444 | 1.9 MB | [preview](objects/snr-0509-67.5/preview-hubble-4-filters.jpg) |
 | [Southern Crab Nebula (Hen 2-104): our colour composite](objects/southern-crab/README.md) | [hubble-6-filters.png](objects/southern-crab/hubble-6-filters.png) | 2,080 × 2,440 | 2.2 MB | [preview](objects/southern-crab/preview-hubble-6-filters.jpg) |
 | [Southern Ring Nebula (NGC 3132) — our colour composite](objects/southern-ring/README.md) | [webb-nircam-6-filters.png](objects/southern-ring/webb-nircam-6-filters.png) | 4,723 × 4,399 | 11.8 MB | [preview](objects/southern-ring/preview-webb-nircam-6-filters.jpg) |
 | [Tadpole Galaxy (UGC 10214) - Hubble ACS/WFC](objects/tadpole/README.md) | [hubble-3-filters.png](objects/tadpole/hubble-3-filters.png) | 3,630 × 4,480 | 9.1 MB | [preview](objects/tadpole/preview-hubble-3-filters.jpg) |
