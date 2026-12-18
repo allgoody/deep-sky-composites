@@ -4,6 +4,8 @@ Colour images of nebulae and other deep-sky objects, built from the public black
 
 The list of images is in [catalogue.md](catalogue.md). Each object has its own folder in `objects/`.
 
+The [M63 artistic supplements](objects/m63/README.md#ai-generated-artwork-and-flyby) include an AI-generated wide view and a simulated 4K flight. The catalogue and the processing method below cover the observational composites only.
+
 ## How the images are made
 
 Telescope cameras record brightness only, through one filter at a time. A colour image is made by combining several of those exposures.
