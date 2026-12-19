@@ -20,6 +20,16 @@ The camera rolls 86° as it approaches the pair. Follow the dark bridge between 
 
 The galaxies come from the [four-filter Hubble composite](hubble-4-filters.png). The film adds simulated foreground stars and clusters at different distances to create parallax. The depth and camera motion are artistic choices. The turn represents the camera rolling, not a time-lapse of the galaxies moving. The still image and filter layers contain no added stars.
 
+## Night Crossing — a flight into the Antennae
+
+[Download the 4K film](https://github.com/allgoody/deep-sky-composites/releases/download/antennae-night-crossing/Antennae-Night-Crossing-4K.mp4) · [Watch the smaller 720p copy](https://raw.githubusercontent.com/allgoody/deep-sky-composites/main/objects/antennae/Antennae-Night-Crossing-720p.mp4) · [View file on GitHub](Antennae-Night-Crossing-720p.mp4)
+
+60 seconds · 2160 × 3840 (9:16) · 30 fps · H.264 with stereo AAC
+
+The flight begins with both galaxies in view, then dips toward the upper disc and follows a dust lane into a pink stellar nursery. Three close encounters reveal textured stellar surfaces and glowing coronae. Listen for a high note at each pass, around 25, 38 and 46 seconds. The piano settles as the camera rises toward the companion galaxy. Mind Margins created the film and its original score, *Night Crossing*.
+
+The [Hubble composite](hubble-4-filters.png) supplies the projected colours and structure. The flight is an artistic reconstruction. The discs' depth, individual stars, molecular clouds and lighting are simulated. Stellar sizes and travel times are exaggerated for the film. The observations below describe the source image.
+
 ## Observations
 
 NASA/ESA Hubble Space Telescope, ACS/WFC, programme 10188, visit 10, PI Brad C. Whitmore. All four observation dates are 21 July 2004. MAST TAP ObsPointing and HAP-SVM FITS headers checked 18 December 2026. Recorded wavelengths are PHOTPLAM pivot values. The drizzled science planes are in electrons per second.
