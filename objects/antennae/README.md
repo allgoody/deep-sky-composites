@@ -10,6 +10,16 @@ Not kept in git; attached to this repository's releases.
 
 This view centres on the two interacting galaxies, their dust lanes and compact star-forming regions. The long tidal tails extend beyond the frame. The master `hubble-4-filters.png` is 3840 × 3800 pixels at approximately 0.050 arcsec per pixel, or 3.20 × 3.17 arcminutes. North points about 30.6° right of vertical.
 
+## Orbit — 4K portrait film
+
+[Download Antennae-Orbit-4K.mp4](https://raw.githubusercontent.com/allgoody/deep-sky-composites/main/objects/antennae/Antennae-Orbit-4K.mp4) · [View file on GitHub](Antennae-Orbit-4K.mp4)
+
+60 seconds · 2160 × 3840 (9:16) · 30 fps · H.264 with stereo AAC · 102 MB
+
+The camera rolls 86° as it approaches the pair. Follow the dark bridge between the two bright nuclei and the pink knots of star formation along its edge. The soundtrack, *Orbit*, was composed for this film.
+
+The galaxies come from the [four-filter Hubble composite](hubble-4-filters.png). The film adds simulated foreground stars and clusters at different distances to create parallax. The depth and camera motion are artistic choices. The turn represents the camera rolling, not a time-lapse of the galaxies moving. The still image and filter layers contain no added stars.
+
 ## Observations
 
 NASA/ESA Hubble Space Telescope, ACS/WFC, programme 10188, visit 10, PI Brad C. Whitmore. All four observation dates are 21 July 2004. MAST TAP ObsPointing and HAP-SVM FITS headers checked 18 December 2026. Recorded wavelengths are PHOTPLAM pivot values. The drizzled science planes are in electrons per second.
