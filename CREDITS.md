@@ -36,6 +36,14 @@ The [Whirlpool composite](objects/m51/README.md) and its tile on the [poster](fi
 - **Short:** `Data: ESO, programme <ID> (<survey or PI>). Processing: Mind Margins. CC BY 4.0`
 - **Long:** "Based on data obtained from the ESO Science Archive Facility with DOI https://doi.org/10.18727/archive/<NNN>, from observations collected at the European Southern Observatory under ESO programme <ID>. The data are © ESO, licensed CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: colour composite and processing by Mind Margins."
 
+## Arp 251
+
+Based on data obtained from the ESO Science Archive Facility with DOI [10.18727/archive/99](https://doi.org/10.18727/archive/99).
+
+Based on data collected with the INAF VST telescope at the ESO Paranal Observatory.
+
+Mind Margins cropped, registered, background-corrected, stretched and combined the four OmegaCAM filters in colour. Retain the [Arp 251 attribution](objects/arp-251/README.md#data-attribution) and [CC BY 4.0 licence](https://creativecommons.org/licenses/by/4.0/) with the images and layers.
+
 ## For all
 
 - Hubble and Webb data from MAST are in the public domain (CC0); MAST's high-level science products are CC BY 4.0. ESO data are © ESO under CC BY 4.0. Euclid ERO data are free to use with ESA's credit. So the ESO, Euclid and high-level-product credits must stay with any image made from them.

@@ -1,6 +1,6 @@
 # Deep-sky colour composites
 
-Colour images of nebulae and other deep-sky objects, built from the public black-and-white exposures of the Hubble and James Webb space telescopes (and, later, ESO telescopes). Each image comes with the data it was made from, the colour given to each filter, and its known defects.
+Colour images of nebulae and other deep-sky objects, built from the public black-and-white exposures of the Hubble and James Webb space telescopes and the INAF VST at ESO Paranal. Each image comes with the data it was made from, the colour given to each filter, and its known defects.
 
 The list of images is in [catalogue.md](catalogue.md). Each object has its own folder in `objects/`.
 
@@ -38,5 +38,5 @@ Large files are not kept in git. They are attached to this repository’s releas
 ## Credit and licence
 
 - The credit wording for each archive is in [CREDITS.md](CREDITS.md). The data credit in an object's README must be kept with the image.
-- Our processing is dedicated to the public domain (CC0 1.0): use the images freely, including commercially. Images made from ESO data must keep the ESO credit. Details: [LICENSE.md](LICENSE.md).
+- Our processing is dedicated to the public domain (CC0 1.0): use the images freely, including commercially. For [Arp 251](objects/arp-251/README.md#data-attribution), retain the ESO and INAF VST credits, licence link and description of changes. Details: [LICENSE.md](LICENSE.md).
 - These are **not official images** of NASA, ESA, CSA, STScI or ESO, and those organisations do not endorse them.
