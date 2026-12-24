@@ -13,7 +13,7 @@ You may copy, change, distribute and use the images, including for commercial pu
 
 - Standard **Hubble and Webb** archive data are public domain. The [MAST terms](https://archive.stsci.edu/publishing/data-use) distinguish community high-level science products, which carry [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
 - The Hubble Heritage mosaics used in [M51](objects/m51/README.md) and the [Hubble Horsehead](objects/horsehead/README.md) require attribution. Keep the creator and MAST credits, licence link and description of changes with these images, layers and the [poster](first-100/README.md). Our CC0 dedication applies to our processing.
-- The Euclid Horsehead image and poster include data from ESA/Euclid/Euclid Consortium/NASA/ERO2024 (doi:10.57780/esa-qmocze3). Retain that acknowledgement.
+- The Euclid Horsehead image, [Messier 78](objects/m78/README.md) and poster include data from ESA/Euclid/Euclid Consortium/NASA/ERO2024 (doi:10.57780/esa-qmocze3). Retain that acknowledgement.
 - **ESO data** are © ESO and licensed under CC BY 4.0. An image made from ESO data is **not** free of conditions: the ESO credit given in that image's README must be kept with it. Each such image says so in its README.
 - For [Arp 251](objects/arp-251/README.md#data-attribution), retain both the ESO archive DOI and INAF VST acknowledgement, the [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) link and a description of changes. The layer ZIP includes the source headers and credits.
 

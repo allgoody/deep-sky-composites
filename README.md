@@ -1,6 +1,6 @@
 # Deep-sky colour composites
 
-Colour images of nebulae and other deep-sky objects, built from the public black-and-white exposures of the Hubble and James Webb space telescopes and the INAF VST at ESO Paranal. Each image comes with the data it was made from, the colour given to each filter, and its known defects.
+Colour images of nebulae and other deep-sky objects, built from public observations by Hubble, Webb, Euclid, Chandra and the INAF VST at ESO Paranal. Each image comes with the data it was made from, the colour given to each filter, and its known defects.
 
 The list of images is in [catalogue.md](catalogue.md). Each object has its own folder in `objects/`.
 
@@ -14,7 +14,7 @@ The [M63 artistic supplements](objects/m63/README.md#ai-generated-artwork-and-fl
 
 ## How the images are made
 
-Telescope cameras record brightness only, through one filter at a time. A colour image is made by combining several of those exposures.
+Optical and infrared cameras record brightness through one filter at a time. For Chandra, we sort individual X-ray detections into energy bands. A colour image is made by combining several of those exposures.
 
 - **One display colour per filter, in wavelength order:** the shortest wavelength is shown bluest, the longest reddest. A narrow filter records the light of one gas (for example oxygen at 501 nm), so each colour in the picture stands for something real. Each object's README says which.
 - **All colour comes from the exposures.** Nothing is painted. No colour is invented for a single grey image, and no AI colourisation or AI upscaling is used. No detail is added.

@@ -14,6 +14,10 @@ The processing is credited to **Mind Margins**, the YouTube channel these images
 - **Short:** `Data: NASA/ESA/CSA James Webb Space Telescope, programme <number> (PI <name>), from MAST/STScI. Processing: Mind Margins.`
 - **Long:** "Based on observations made with the NASA/ESA/CSA James Webb Space Telescope. The data were obtained from the Mikulski Archive for Space Telescopes at the Space Telescope Science Institute, which is operated by the Association of Universities for Research in Astronomy, Inc., under NASA contract NAS5-03127 for JWST. These observations are associated with program #<number>. Colour composite and processing: Mind Margins."
 
+## Chandra X-ray Observatory
+
+[Tycho’s supernova remnant](objects/tychos-supernova-remnant/README.md) uses NASA Chandra ACIS-I observations from sequence 501025 via HEASARC. Mind Margins registered the events and combined the three X-ray energy bands. The included geometric exposure map is for display only.
+
 ## Euclid (ESA)
 
 Read on 2026-12-17 from [Euclid credits and DOI](https://www.cosmos.esa.int/web/euclid/ero-credits).
