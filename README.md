@@ -1,6 +1,6 @@
 # Deep-sky colour composites
 
-Colour images of nebulae and other deep-sky objects, built from public observations by Hubble, Webb, Euclid, Chandra and the INAF VST at ESO Paranal. Each image comes with the data it was made from, the colour given to each filter, and its known defects.
+Colour images of nebulae and other deep-sky objects, built from public observations by Hubble, Webb, WISE, Euclid, Chandra and the INAF VST at ESO Paranal. Each image comes with the data it was made from, the colour given to each filter, and its known defects.
 
 The list of images is in [catalogue.md](catalogue.md). Each object has its own folder in `objects/`.
 

@@ -14,6 +14,10 @@ The processing is credited to **Mind Margins**, the YouTube channel these images
 - **Short:** `Data: NASA/ESA/CSA James Webb Space Telescope, programme <number> (PI <name>), from MAST/STScI. Processing: Mind Margins.`
 - **Long:** "Based on observations made with the NASA/ESA/CSA James Webb Space Telescope. The data were obtained from the Mikulski Archive for Space Telescopes at the Space Telescope Science Institute, which is operated by the Association of Universities for Research in Astronomy, Inc., under NASA contract NAS5-03127 for JWST. These observations are associated with program #<number>. Colour composite and processing: Mind Margins."
 
+## WISE and NEOWISE
+
+[The Rosette Nebula](objects/rosette-nebula/README.md) uses AllWISE tiles and WISE single exposures from NASA/JPL-Caltech/UCLA via IRSA. NASA funded WISE, a joint project of UCLA and the Jet Propulsion Laboratory at Caltech, and NEOWISE, a JPL/Caltech project. Data accessed through the NASA-funded Infrared Science Archive operated by Caltech. Mind Margins aligned and combined the four infrared bands.
+
 ## Chandra X-ray Observatory
 
 [Tycho’s supernova remnant](objects/tychos-supernova-remnant/README.md) uses NASA Chandra ACIS-I observations from sequence 501025 via HEASARC. Mind Margins registered the events and combined the three X-ray energy bands. The included geometric exposure map is for display only.
