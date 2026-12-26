@@ -59,7 +59,9 @@ Built by the workshop's `tools/publish.py`; do not edit by hand.
 | [Lion Nebula (NGC 2392, formerly called the Eskimo Nebula) — our colour composite](objects/eskimo/README.md) | [webb-nircam-6-filters.png](objects/eskimo/webb-nircam-6-filters.png) | 3,455 × 3,455 | 4.0 MB | [preview](objects/eskimo/preview-webb-nircam-6-filters.jpg) |
 | [ESO 239-IG002](objects/eso-239-ig002/README.md) | [hubble-2-filters.png](objects/eso-239-ig002/hubble-2-filters.png) | 3,253 × 3,253 | 31.7 MB | [preview](objects/eso-239-ig002/preview-hubble-2-filters.jpg) |
 | [ESO 507-70](objects/eso-507-70/README.md) | [hubble-2-filters.png](objects/eso-507-70/hubble-2-filters.png) | 3,092 × 3,092 | 35.4 MB | [preview](objects/eso-507-70/preview-hubble-2-filters.jpg) |
+| [ESO 593-8 — blue knots and crossing dust lanes](objects/eso-593-8/README.md) | [hubble-2-filters.png](objects/eso-593-8/hubble-2-filters.png) | 2,712 × 2,712 | 27.3 MB | [preview](objects/eso-593-8/preview-hubble-2-filters.jpg) |
 | [ESO 69-6](objects/eso-69-6/README.md) | [hubble-2-filters.png](objects/eso-69-6/hubble-2-filters.png) | 3,844 × 3,844 | 55.2 MB | [preview](objects/eso-69-6/preview-hubble-2-filters.jpg) |
+| [ESO 77-14 — two spiral cores and a long tidal tail](objects/eso-77-14/README.md) | [hubble-2-filters.png](objects/eso-77-14/hubble-2-filters.png) | 3,034 × 3,034 | 32.6 MB | [preview](objects/eso-77-14/preview-hubble-2-filters.jpg) |
 | [ESO 99-4](objects/eso-99-4/README.md) | [hubble-2-filters.png](objects/eso-99-4/hubble-2-filters.png) | 3,308 × 3,308 | 41.0 MB | [preview](objects/eso-99-4/preview-hubble-2-filters.jpg) |
 | [FS Tauri · wide field](objects/fs-tauri/README.md) | [webb-6-filters.png](objects/fs-tauri/webb-6-filters.png) | 4,800 × 4,640 | 77.5 MB | [preview](objects/fs-tauri/preview-webb-6-filters.jpg) |
 | [Galactic Centre IRS 3 field · revision 3](objects/galactic-centre-irs-3/README.md) | [webb-9-filters.png](objects/galactic-centre-irs-3/webb-9-filters.png) | 4,446 × 3,230 | 75.8 MB | [preview](objects/galactic-centre-irs-3/preview-webb-9-filters.jpg) |
@@ -121,6 +123,7 @@ Built by the workshop's `tools/publish.py`; do not edit by hand.
 | [MACS J0416](objects/macs-j0416/README.md) | [webb-8-filters.png](objects/macs-j0416/webb-8-filters.png) | 3,490 × 3,150 | 31.4 MB | [preview](objects/macs-j0416/preview-webb-8-filters.jpg) |
 | [MACS J1149.5+2223](objects/macs-j1149/README.md) | [hubble-7-filters.png](objects/macs-j1149/hubble-7-filters.png) | 2,270 × 1,948 | 18.9 MB | [preview](objects/macs-j1149/preview-hubble-7-filters.jpg) |
 | [MACS J1423](objects/macs-j1423/README.md) | [webb-6-filters.png](objects/macs-j1423/webb-6-filters.png) | 4,657 × 4,624 | 24.4 MB | [preview](objects/macs-j1423/preview-webb-6-filters.jpg) |
+| [Markarian 273 — DS-206](objects/markarian-273/README.md) | [hubble-2-filters.png](objects/markarian-273/hubble-2-filters.png) | 3,263 × 3,263 | 33.1 MB | [preview](objects/markarian-273/preview-hubble-2-filters.jpg) |
 | [MCG+08-11-002](objects/mcg+08-11-002/README.md) | [hubble-2-filters.png](objects/mcg+08-11-002/hubble-2-filters.png) | 2,393 × 2,393 | 23.3 MB | [preview](objects/mcg+08-11-002/preview-hubble-2-filters.jpg) |
 | [MCG-03-34-064](objects/mcg-03-34-064/README.md) | [hubble-2-filters.png](objects/mcg-03-34-064/hubble-2-filters.png) | 1,059 × 848 | 4.4 MB | [preview](objects/mcg-03-34-064/preview-hubble-2-filters.jpg) |
 | [Messier 12](objects/messier-12/README.md) | [hubble-6-filters.png](objects/messier-12/hubble-6-filters.png) | 3,864 × 3,676 | 75.8 MB | [preview](objects/messier-12/preview-hubble-6-filters.jpg) |
@@ -184,6 +187,7 @@ Built by the workshop's `tools/publish.py`; do not edit by hand.
 | [NGC 4565 — the Needle Galaxy’s disc](objects/ngc-4565/README.md) | [hubble-2-filters.png](objects/ngc-4565/hubble-2-filters.png) | 3,860 × 3,048 | 59.8 MB | [preview](objects/ngc-4565/preview-hubble-2-filters.jpg) |
 | [NGC 4571](objects/ngc-4571/README.md) | [hubble-5-filters.png](objects/ngc-4571/hubble-5-filters.png) | 4,000 × 3,860 | 71.9 MB | [preview](objects/ngc-4571/preview-hubble-5-filters.jpg) |
 | [NGC 4634](objects/ngc-4634/README.md) | [hubble-5-filters.png](objects/ngc-4634/hubble-5-filters.png) | 2,796 × 2,388 | 28.3 MB | [preview](objects/ngc-4634/preview-hubble-5-filters.jpg) |
+| [NGC 4710 • DS-203](objects/ngc-4710/README.md) | [hubble-2-filters.png](objects/ngc-4710/hubble-2-filters.png) | 3,360 × 1,296 | 21.0 MB | [preview](objects/ngc-4710/preview-hubble-2-filters.jpg) |
 | [Black Eye Galaxy (M64, NGC 4826)](objects/ngc-4826/README.md) | [hubble-5-filters.png](objects/ngc-4826/hubble-5-filters.png) | 4,032 × 3,483 | 17.0 MB | [preview](objects/ngc-4826/preview-hubble-5-filters.jpg) |
 | [Spiral Planetary Nebula (NGC 5189): our colour composite](objects/ngc-5189/README.md) | [hubble-5-filters.png](objects/ngc-5189/hubble-5-filters.png) | 3,964 × 3,979 | 18.0 MB | [preview](objects/ngc-5189/preview-hubble-5-filters.jpg) |
 | [NGC 5252](objects/ngc-5252/README.md) | [hubble-4-filters.png](objects/ngc-5252/hubble-4-filters.png) | 738 × 644 | 2.2 MB | [preview](objects/ngc-5252/preview-hubble-4-filters.jpg) |
@@ -231,6 +235,7 @@ Built by the workshop's `tools/publish.py`; do not edit by hand.
 | [Serpens Nebula (Serpens Main)](objects/serpens/README.md) | [webb-4-filters.png](objects/serpens/webb-4-filters.png) | 4,768 × 3,840 | 21.7 MB | [preview](objects/serpens/preview-webb-4-filters.jpg) |
 | [Seyfert's Sextet (Hickson Compact Group 79)](objects/seyferts-sextet/README.md) | [hubble-4-filters.png](objects/seyferts-sextet/hubble-4-filters.png) | 3,276 × 3,068 | 2.5 MB | [preview](objects/seyferts-sextet/preview-hubble-4-filters.jpg) |
 | [Sharpless 2-106 (S106) — Hubble](objects/sh2-106/README.md) | [hubble-3-filters.png](objects/sh2-106/hubble-3-filters.png) | 3,728 × 3,040 | 12.5 MB | [preview](objects/sh2-106/preview-hubble-3-filters.jpg) |
+| [Sh2-284 — the bipolar jet of S284p1](objects/sh2-284/README.md) | [webb-6-filters.png](objects/sh2-284/webb-6-filters.png) | 2,896 × 2,866 | 38.7 MB | [preview](objects/sh2-284/preview-webb-6-filters.jpg) |
 | [SMACS 0723 - Webb's First Deep Field](objects/smacs-0723/README.md) | [webb-6-filters.png](objects/smacs-0723/webb-6-filters.png) | 4,272 × 4,360 | 11.7 MB | [preview](objects/smacs-0723/preview-webb-6-filters.jpg) |
 | [SN 1006, northwest shock front](objects/sn-1006/README.md) | [hubble-4-filters.png](objects/sn-1006/hubble-4-filters.png) | 2,560 × 1,440 | 1.3 MB | [preview](objects/sn-1006/preview-hubble-4-filters.jpg) |
 | [SNR 0454-67.2](objects/snr-0454-67.2/README.md) | [hubble-4-filters.png](objects/snr-0454-67.2/hubble-4-filters.png) | 3,858 × 3,989 | 20.6 MB | [preview](objects/snr-0454-67.2/preview-hubble-4-filters.jpg) |
@@ -252,6 +257,7 @@ Built by the workshop's `tools/publish.py`; do not edit by hand.
 | [UGC 4305 – Holmberg II](objects/ugc-4305/README.md) | [hubble-4-filters.png](objects/ugc-4305/hubble-4-filters.png) | 3,672 × 3,610 | 67.8 MB | [preview](objects/ugc-4305/preview-hubble-4-filters.jpg) |
 | [UGC 685](objects/ugc-685/README.md) | [hubble-5-filters.png](objects/ugc-685/hubble-5-filters.png) | 2,650 × 1,790 | 23.7 MB | [preview](objects/ugc-685/preview-hubble-5-filters.jpg) |
 | [UGC 8201](objects/ugc-8201/README.md) | [hubble-2-filters.png](objects/ugc-8201/hubble-2-filters.png) | 3,860 × 3,942 | 73.6 MB | [preview](objects/ugc-8201/preview-hubble-2-filters.jpg) |
+| [UGC 8335 • DS-194](objects/ugc-8335/README.md) | [hubble-2-filters.png](objects/ugc-8335/hubble-2-filters.png) | 3,060 × 3,060 | 40.4 MB | [preview](objects/ugc-8335/preview-hubble-2-filters.jpg) |
 | [Uranus · moving moons](objects/uranus/README.md) | [webb-4-filters.png](objects/uranus/webb-4-filters.png) | 566 × 409 | 1.1 MB | [preview](objects/uranus/preview-webb-4-filters.jpg) |
 | [V838 Monocerotis - the light echo](objects/v838-mon/README.md) | [hubble-3-filters.png](objects/v838-mon/hubble-3-filters.png) | 2,126 × 2,336 | 3.3 MB | [preview](objects/v838-mon/preview-hubble-3-filters.jpg) |
 | [Eastern Veil Nebula, south-east cloud](objects/veil-east/README.md) | [eastern-veil.png](objects/veil-east/eastern-veil.png) | 4,000 × 3,928 | 15.4 MB | [preview](objects/veil-east/preview-eastern-veil.jpg) |
