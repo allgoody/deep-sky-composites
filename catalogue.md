@@ -5,6 +5,7 @@ Built by the workshop's `tools/publish.py`; do not edit by hand.
 | Object | Image | Size, px | File | Preview |
 |---|---|---|---|---|
 | [3C 58, optical filaments](objects/3c-58/README.md) | [hubble-2-filters-mosaic.png](objects/3c-58/hubble-2-filters-mosaic.png) | 5,300 × 3,376 | 11.0 MB | [preview](objects/3c-58/preview-hubble-2-filters-mosaic.jpg) |
+| [47 Tucanae • DS-159](objects/47-tucanae/README.md) | [hubble-2-filters.png](objects/47-tucanae/hubble-2-filters.png) | 2,992 × 4,000 | 65.6 MB | [preview](objects/47-tucanae/preview-hubble-2-filters.jpg) |
 | [Abell 209](objects/abell-209/README.md) | [hubble-12-filters.png](objects/abell-209/hubble-12-filters.png) | 3,332 × 2,008 | 25.2 MB | [preview](objects/abell-209/preview-hubble-12-filters.jpg) |
 | [Pandora’s Cluster (Abell 2744) — the lensing core](objects/abell-2744/README.md) | [webb-6-filters.png](objects/abell-2744/webb-6-filters.png) | 3,840 × 2,400 | 6.6 MB | [preview](objects/abell-2744/preview-webb-6-filters.jpg) |
 | [AG Carinae](objects/ag-carinae/README.md) | [hubble-4-filters.png](objects/ag-carinae/hubble-4-filters.png) | 1,856 × 1,952 | 3.0 MB | [preview](objects/ag-carinae/preview-hubble-4-filters.jpg) |
@@ -32,6 +33,7 @@ Built by the workshop's `tools/publish.py`; do not edit by hand.
 | [Arp 302 (UGC 9618)](objects/arp-302/README.md) | [hubble-3-filters.png](objects/arp-302/hubble-3-filters.png) | 1,940 × 1,940 | 15.9 MB | [preview](objects/arp-302/preview-hubble-3-filters.jpg) |
 | [Arp 87 — NGC 3808 and NGC 3808B](objects/arp-87/README.md) | [hubble-4-filters.png](objects/arp-87/hubble-4-filters.png) | 2,302 × 1,176 | 1.7 MB | [preview](objects/arp-87/preview-hubble-4-filters.jpg) |
 | [Beta Pictoris · Hubble ACS/HRC · 1 October 2003](objects/beta-pictoris/README.md) | [hubble-3-filters.png](objects/beta-pictoris/hubble-3-filters.png) | 908 × 216 | 0.7 MB | [preview](objects/beta-pictoris/preview-hubble-3-filters.jpg) |
+| [Blue Planetary — the filaments of NGC 3918](objects/blue-planetary/README.md) | [hubble-3-filters.png](objects/blue-planetary/hubble-3-filters.png) | 651 × 667 | 1.9 MB | [preview](objects/blue-planetary/preview-hubble-3-filters.jpg) |
 | [Bubble Nebula (NGC 7635) — our Hubble colour composite](objects/bubble-nebula/README.md) | [hubble-3-filters-mosaic.png](objects/bubble-nebula/hubble-3-filters-mosaic.png) | 7,680 × 7,288 | 96.6 MB | [preview](objects/bubble-nebula/preview-hubble-3-filters-mosaic.jpg) |
 | [Bullet Cluster (1E 0657-56)](objects/bullet-cluster/README.md) | [webb-8-filters.png](objects/bullet-cluster/webb-8-filters.png) | 11,072 × 4,608 | 27.1 MB | [preview](objects/bullet-cluster/preview-webb-8-filters.jpg) |
 | [Butterfly Nebula (NGC 6302): our colour composite](objects/butterfly/README.md) | [hubble-6-filters.png](objects/butterfly/hubble-6-filters.png) | 3,672 × 4,052 | 10.2 MB | [preview](objects/butterfly/preview-hubble-6-filters.jpg) |
@@ -72,6 +74,7 @@ Built by the workshop's `tools/publish.py`; do not edit by hand.
 | [Herbig–Haro 46/47](objects/hh-46-47/README.md) | [webb-6-filters.png](objects/hh-46-47/webb-6-filters.png) | 7,680 × 4,451 | 47.0 MB | [preview](objects/hh-46-47/preview-webb-6-filters.jpg) |
 | [Hickson Compact Group 7](objects/hickson-compact-group-7/README.md) | [hubble-3-filters.png](objects/hickson-compact-group-7/hubble-3-filters.png) | 3,914 × 3,595 | 40.4 MB | [preview](objects/hickson-compact-group-7/preview-hubble-3-filters.jpg) |
 | [Hickson Compact Group 90](objects/hickson-compact-group-90/README.md) | [hubble-2-filters.png](objects/hickson-compact-group-90/hubble-2-filters.png) | 3,841 × 3,840 | 64.1 MB | [preview](objects/hickson-compact-group-90/preview-hubble-2-filters.jpg) |
+| [Hickson Compact Group 96 • DS-170](objects/hickson-compact-group-96/README.md) | [hubble-2-filters.png](objects/hickson-compact-group-96/hubble-2-filters.png) | 3,252 × 3,252 | 48.4 MB | [preview](objects/hickson-compact-group-96/preview-hubble-2-filters.jpg) |
 | [Hoag's Object](objects/hoags-object/README.md) | [hubble-3-filters.png](objects/hoags-object/hubble-3-filters.png) | 1,521 × 1,489 | 1.3 MB | [preview](objects/hoags-object/preview-hubble-3-filters.jpg) |
 | [Horsehead Nebula (Barnard 33) — our Euclid, Hubble and Webb colour composites](objects/horsehead/README.md) | [euclid-vis-nisp-4-bands.png](objects/horsehead/euclid-vis-nisp-4-bands.png) | 5,230 × 5,602 | 48.5 MB | [preview](objects/horsehead/preview-euclid-vis-nisp-4-bands.jpg) |
 | [Horsehead Nebula (Barnard 33) — our Euclid, Hubble and Webb colour composites](objects/horsehead/README.md) | [hubble-ir-2-filters-mosaic.png](objects/horsehead/hubble-ir-2-filters-mosaic.png) | 2,626 × 2,872 | 13.6 MB | [preview](objects/horsehead/preview-hubble-ir-2-filters-mosaic.jpg) |
@@ -89,6 +92,7 @@ Built by the workshop's `tools/publish.py`; do not edit by hand.
 | [IC 4663](objects/ic-4663/README.md) | [hubble-3-filters.png](objects/ic-4663/hubble-3-filters.png) | 530 × 530 | 0.6 MB | [preview](objects/ic-4663/preview-hubble-3-filters.jpg) |
 | [IC 4687 triplet](objects/ic-4687-triplet/README.md) | [hubble-5-filters.png](objects/ic-4687-triplet/hubble-5-filters.png) | 3,514 × 3,514 | 40.4 MB | [preview](objects/ic-4687-triplet/preview-hubble-5-filters.jpg) |
 | [II Zw 096 · Galactic Get-Together](objects/ii-zw-096/README.md) | [webb-7-filters.png](objects/ii-zw-096/webb-7-filters.png) | 3,000 × 2,400 | 3.9 MB | [preview](objects/ii-zw-096/preview-webb-7-filters.jpg) |
+| [IRAS 22491-1808 — DS-176](objects/iras-22491-1808/README.md) | [hubble-2-filters.png](objects/iras-22491-1808/hubble-2-filters.png) | 2,503 × 2,504 | 17.4 MB | [preview](objects/iras-22491-1808/preview-hubble-2-filters.jpg) |
 | [Iris Nebula (NGC 7023), northwest field](objects/iris/README.md) | [hubble-4-filters.png](objects/iris/hubble-4-filters.png) | 3,880 × 3,830 | 8.8 MB | [preview](objects/iris/preview-hubble-4-filters.jpg) |
 | [Quasar J0100+2802 and its surrounding field](objects/j0100-2802/README.md) | [webb-3-filters.png](objects/j0100-2802/webb-3-filters.png) | 7,680 × 3,737 | 11.6 MB | [preview](objects/j0100-2802/preview-webb-3-filters.jpg) |
 | [Jewel Box Cluster / NGC 4755](objects/jewel-box-cluster/README.md) | [hubble-7-filters.png](objects/jewel-box-cluster/hubble-7-filters.png) | 3,299 × 1,611 | 19.8 MB | [preview](objects/jewel-box-cluster/preview-hubble-7-filters.jpg) |
@@ -183,6 +187,8 @@ Built by the workshop's `tools/publish.py`; do not edit by hand.
 | [Black Eye Galaxy (M64, NGC 4826)](objects/ngc-4826/README.md) | [hubble-5-filters.png](objects/ngc-4826/hubble-5-filters.png) | 4,032 × 3,483 | 17.0 MB | [preview](objects/ngc-4826/preview-hubble-5-filters.jpg) |
 | [Spiral Planetary Nebula (NGC 5189): our colour composite](objects/ngc-5189/README.md) | [hubble-5-filters.png](objects/ngc-5189/hubble-5-filters.png) | 3,964 × 3,979 | 18.0 MB | [preview](objects/ngc-5189/preview-hubble-5-filters.jpg) |
 | [NGC 5252](objects/ngc-5252/README.md) | [hubble-4-filters.png](objects/ngc-5252/hubble-4-filters.png) | 738 × 644 | 2.2 MB | [preview](objects/ngc-5252/preview-hubble-4-filters.jpg) |
+| [NGC 5256 — twin nuclei and the blue tidal arc](objects/ngc-5256/README.md) | [hubble-2-filters.png](objects/ngc-5256/hubble-2-filters.png) | 3,052 × 3,052 | 37.3 MB | [preview](objects/ngc-5256/preview-hubble-2-filters.jpg) |
+| [NGC 5331 — DS-165](objects/ngc-5331/README.md) | [hubble-2-filters.png](objects/ngc-5331/hubble-2-filters.png) | 3,134 × 3,134 | 26.0 MB | [preview](objects/ngc-5331/preview-hubble-2-filters.jpg) |
 | [NGC 5793](objects/ngc-5793/README.md) | [hubble-2-filters.png](objects/ngc-5793/hubble-2-filters.png) | 3,231 × 1,352 | 18.8 MB | [preview](objects/ngc-5793/preview-hubble-2-filters.jpg) |
 | [NGC 5866 — the Spindle Galaxy](objects/ngc-5866/README.md) | [hubble-3-filters.png](objects/ngc-5866/hubble-3-filters.png) | 3,166 × 3,716 | 56.0 MB | [preview](objects/ngc-5866/preview-hubble-3-filters.jpg) |
 | [NGC 5949](objects/ngc-5949/README.md) | [hubble-5-filters.png](objects/ngc-5949/hubble-5-filters.png) | 3,952 × 1,980 | 36.2 MB | [preview](objects/ngc-5949/preview-hubble-5-filters.jpg) |
