@@ -1,0 +1,22 @@
+[
+  {
+    "role": "Master",
+    "source": "webb-8-filters.png",
+    "name": "ngc-1365-webb-8-filters-full.png",
+    "url": "https://github.com/allgoody/deep-sky-composites/releases/download/v1.51.0/ngc-1365-webb-8-filters-full.png",
+    "width": 5238,
+    "height": 4171,
+    "bytes": 106955495,
+    "sha256": "2596b41d9ebb6974b630ec276c6b8cba84bb318f9502046e004c1b35bd2854fa"
+  },
+  {
+    "role": "Measured-only control",
+    "source": "auxiliary/measured-only.png",
+    "name": "ngc-1365-webb-measured-only.png",
+    "url": "https://github.com/allgoody/deep-sky-composites/releases/download/v1.51.0/ngc-1365-webb-measured-only.png",
+    "width": 5238,
+    "height": 4171,
+    "bytes": 106936940,
+    "sha256": "c4b419caf669074ea41a600e6ef2262def57cd9bb160e17f778e1e316ef39081"
+  }
+]
