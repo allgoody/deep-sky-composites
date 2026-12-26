@@ -1,0 +1,22 @@
+[
+  {
+    "role": "Master",
+    "source": "hubble-3-filters.png",
+    "name": "ugc-2885-hubble-3-filters-full.png",
+    "url": "https://github.com/allgoody/deep-sky-composites/releases/download/v1.54.0/ugc-2885-hubble-3-filters-full.png",
+    "width": 7374,
+    "height": 2770,
+    "bytes": 99725989,
+    "sha256": "b885a2389bb2a65d37cc8a261c7c6498d32d98b556797eaf964d7fca978456aa"
+  },
+  {
+    "role": "Measured-only control",
+    "source": "auxiliary/measured-only.png",
+    "name": "ugc-2885-hubble-measured-only.png",
+    "url": "https://github.com/allgoody/deep-sky-composites/releases/download/v1.54.0/ugc-2885-hubble-measured-only.png",
+    "width": 7374,
+    "height": 2770,
+    "bytes": 99728387,
+    "sha256": "05fa05769fe739e8b58e13ebe88f137b8e0289e181698be378a262dc1da1deb4"
+  }
+]
