@@ -159,6 +159,7 @@ Built by the workshop's `tools/publish.py`; do not edit by hand.
 | [NGC 4242](objects/ngc-4242/README.md) | [hubble-6-filters.png](objects/ngc-4242/hubble-6-filters.png) | 3,968 × 3,512 | 71.4 MB | [preview](objects/ngc-4242/preview-hubble-6-filters.jpg) |
 | [NGC 4261 — dust disc around the nucleus](objects/ngc-4261-nucleus/README.md) | [hubble-3-filters.png](objects/ngc-4261-nucleus/hubble-3-filters.png) | 100 × 94 | 0.0 MB | [preview](objects/ngc-4261-nucleus/preview-hubble-3-filters.jpg) |
 | [NGC 4394](objects/ngc-4394/README.md) | [hubble-7-filters.png](objects/ngc-4394/hubble-7-filters.png) | 4,400 × 3,936 | 78.0 MB | [preview](objects/ngc-4394/preview-hubble-7-filters.jpg) |
+| [NGC 4406 · Messier 86](objects/ngc-4406/README.md) | [hubble-3-filters.png](objects/ngc-4406/hubble-3-filters.png) | 3,683 × 3,360 | 50.6 MB | [preview](objects/ngc-4406/preview-hubble-3-filters.jpg) |
 | [NGC 4449 · Webb NIRCam and MIRI](objects/ngc-4449/README.md) | [webb-10-filters.png](objects/ngc-4449/webb-10-filters.png) | 4,960 × 2,800 | 75.5 MB | [preview](objects/ngc-4449/preview-webb-10-filters.jpg) |
 | [NGC 4472 · Messier 49](objects/ngc-4472/README.md) | [hubble-6-filters.png](objects/ngc-4472/hubble-6-filters.png) | 3,725 × 2,982 | 46.4 MB | [preview](objects/ngc-4472/preview-hubble-6-filters.jpg) |
 | [NGC 4486 / Messier 87](objects/ngc-4486/README.md) | [hubble-4-filters.png](objects/ngc-4486/hubble-4-filters.png) | 778 × 812 | 2.8 MB | [preview](objects/ngc-4486/preview-hubble-4-filters.jpg) |
@@ -166,6 +167,7 @@ Built by the workshop's `tools/publish.py`; do not edit by hand.
 | [NGC 4548 (Messier 91)](objects/ngc-4548/README.md) | [hubble-5-filters.png](objects/ngc-4548/hubble-5-filters.png) | 4,010 × 3,880 | 75.2 MB | [preview](objects/ngc-4548/preview-hubble-5-filters.jpg) |
 | [NGC 4565 — the Needle Galaxy’s disc](objects/ngc-4565/README.md) | [hubble-2-filters.png](objects/ngc-4565/hubble-2-filters.png) | 3,860 × 3,048 | 59.8 MB | [preview](objects/ngc-4565/preview-hubble-2-filters.jpg) |
 | [NGC 4571](objects/ngc-4571/README.md) | [hubble-5-filters.png](objects/ngc-4571/hubble-5-filters.png) | 4,000 × 3,860 | 71.9 MB | [preview](objects/ngc-4571/preview-hubble-5-filters.jpg) |
+| [NGC 4634](objects/ngc-4634/README.md) | [hubble-5-filters.png](objects/ngc-4634/hubble-5-filters.png) | 2,796 × 2,388 | 28.3 MB | [preview](objects/ngc-4634/preview-hubble-5-filters.jpg) |
 | [Black Eye Galaxy (M64, NGC 4826)](objects/ngc-4826/README.md) | [hubble-5-filters.png](objects/ngc-4826/hubble-5-filters.png) | 4,032 × 3,483 | 17.0 MB | [preview](objects/ngc-4826/preview-hubble-5-filters.jpg) |
 | [Spiral Planetary Nebula (NGC 5189): our colour composite](objects/ngc-5189/README.md) | [hubble-5-filters.png](objects/ngc-5189/hubble-5-filters.png) | 3,964 × 3,979 | 18.0 MB | [preview](objects/ngc-5189/preview-hubble-5-filters.jpg) |
 | [NGC 5252](objects/ngc-5252/README.md) | [hubble-4-filters.png](objects/ngc-5252/hubble-4-filters.png) | 738 × 644 | 2.2 MB | [preview](objects/ngc-5252/preview-hubble-4-filters.jpg) |
@@ -228,6 +230,7 @@ Built by the workshop's `tools/publish.py`; do not edit by hand.
 | [Tycho’s supernova remnant](objects/tychos-supernova-remnant/README.md) | [chandra-3-bands.png](objects/tychos-supernova-remnant/chandra-3-bands.png) | 1,420 × 1,300 | 4.4 MB | [preview](objects/tychos-supernova-remnant/preview-chandra-3-bands.jpg) |
 | [UGC 12158 - barred spiral and supernova SN 2004ef](objects/ugc-12158/README.md) | [hubble-4-filters.png](objects/ugc-12158/hubble-4-filters.png) | 2,790 × 2,400 | 6.4 MB | [preview](objects/ugc-12158/preview-hubble-4-filters.jpg) |
 | [UGC 4305 – Holmberg II](objects/ugc-4305/README.md) | [hubble-4-filters.png](objects/ugc-4305/hubble-4-filters.png) | 3,672 × 3,610 | 67.8 MB | [preview](objects/ugc-4305/preview-hubble-4-filters.jpg) |
+| [UGC 685](objects/ugc-685/README.md) | [hubble-5-filters.png](objects/ugc-685/hubble-5-filters.png) | 2,650 × 1,790 | 23.7 MB | [preview](objects/ugc-685/preview-hubble-5-filters.jpg) |
 | [UGC 8201](objects/ugc-8201/README.md) | [hubble-2-filters.png](objects/ugc-8201/hubble-2-filters.png) | 3,860 × 3,942 | 73.6 MB | [preview](objects/ugc-8201/preview-hubble-2-filters.jpg) |
 | [Uranus · moving moons](objects/uranus/README.md) | [webb-4-filters.png](objects/uranus/webb-4-filters.png) | 566 × 409 | 1.1 MB | [preview](objects/uranus/preview-webb-4-filters.jpg) |
 | [V838 Monocerotis - the light echo](objects/v838-mon/README.md) | [hubble-3-filters.png](objects/v838-mon/hubble-3-filters.png) | 2,126 × 2,336 | 3.3 MB | [preview](objects/v838-mon/preview-hubble-3-filters.jpg) |
