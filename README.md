@@ -38,5 +38,5 @@ Large files are not kept in git. They are attached to this repository’s releas
 ## Credit and licence
 
 - The credit wording for each archive is in [CREDITS.md](CREDITS.md). The data credit in an object's README must be kept with the image.
-- Our processing is dedicated to the public domain (CC0 1.0): use the images freely, including commercially. For [Arp 251](objects/arp-251/README.md#data-attribution), retain the ESO and INAF VST credits, licence link and description of changes. Details: [LICENSE.md](LICENSE.md).
+- Our processing is dedicated to the public domain (CC0 1.0): use the images freely, including commercially. For [Arp 251](objects/arp-251/README.md#data-attribution), [Arp 261](objects/arp-261/README.md) and [NGC 7252](objects/ngc-7252/README.md), retain the ESO and INAF VST credits, licence link and description of changes. Details: [LICENSE.md](LICENSE.md).
 - These are **not official images** of NASA, ESA, CSA, STScI or ESO, and those organisations do not endorse them.

@@ -1,0 +1,22 @@
+[
+  {
+    "role": "Master",
+    "source": "eso-vst/out/eso-vst-4-filters.png",
+    "name": "ngc-7252-eso-vst-4-filters-full.png",
+    "url": "https://github.com/allgoody/deep-sky-composites/releases/download/v1.59.0/ngc-7252-eso-vst-4-filters-full.png",
+    "width": 5302,
+    "height": 5376,
+    "bytes": 107784841,
+    "sha256": "b407151d8ef8e5be697bac63683614e49e72fc3b7b36421b2d5c6163c242d273"
+  },
+  {
+    "role": "Measured-only control",
+    "source": "eso-vst/out/measured-only.png",
+    "name": "ngc-7252-eso-vst-measured-only.png",
+    "url": "https://github.com/allgoody/deep-sky-composites/releases/download/v1.59.0/ngc-7252-eso-vst-measured-only.png",
+    "width": 5302,
+    "height": 5376,
+    "bytes": 107785668,
+    "sha256": "e5e66922a141f85ee07acb6bface99a53eef69ddb0b307bbe63deb095c2f29ae"
+  }
+]
