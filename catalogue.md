@@ -108,9 +108,11 @@ Built by the workshop's `tools/publish.py`; do not edit by hand.
 | [IC 1727 — UGC 1249](objects/ic-1727/README.md) | [hubble-6-filters.png](objects/ic-1727/hubble-6-filters.png) | 3,165 × 3,068 | 51.3 MB | [preview](objects/ic-1727/preview-hubble-6-filters.jpg) |
 | [IC 1954](objects/ic-1954/README.md) | [hubble-5-filters.png](objects/ic-1954/hubble-5-filters.png) | 4,000 × 3,820 | 74.5 MB | [preview](objects/ic-1954/preview-hubble-5-filters.jpg) |
 | [IC 2184](objects/ic-2184/README.md) | [hubble-3-filters.png](objects/ic-2184/hubble-3-filters.png) | 922 × 922 | 3.4 MB | [preview](objects/ic-2184/preview-hubble-3-filters.jpg) |
+| [IC 2448 · DS-198](objects/ic-2448/README.md) | [hubble-3-filters.png](objects/ic-2448/hubble-3-filters.png) | 556 × 556 | 1.2 MB | [preview](objects/ic-2448/preview-hubble-3-filters.jpg) |
 | [IC 2545](objects/ic-2545/README.md) | [hubble-2-filters.png](objects/ic-2545/hubble-2-filters.png) | 2,520 × 2,520 | 23.8 MB | [preview](objects/ic-2545/preview-hubble-2-filters.jpg) |
 | [IC 289](objects/ic-289/README.md) | [hubble-5-filters.png](objects/ic-289/hubble-5-filters.png) | 700 × 700 | 2.3 MB | [preview](objects/ic-289/preview-hubble-5-filters.jpg) |
 | [IC 335](objects/ic-335/README.md) | [hubble-2-filters.png](objects/ic-335/hubble-2-filters.png) | 3,820 × 966 | 15.0 MB | [preview](objects/ic-335/preview-hubble-2-filters.jpg) |
+| [IC 4247 – five Hubble bands](objects/ic-4247/README.md) | [hubble-5-filters.png](objects/ic-4247/hubble-5-filters.png) | 2,720 × 2,060 | 27.9 MB | [preview](objects/ic-4247/preview-hubble-5-filters.jpg) |
 | [IC 4634](objects/ic-4634/README.md) | [hubble-5-filters.png](objects/ic-4634/hubble-5-filters.png) | 642 × 642 | 1.4 MB | [preview](objects/ic-4634/preview-hubble-5-filters.jpg) |
 | [IC 4663](objects/ic-4663/README.md) | [hubble-3-filters.png](objects/ic-4663/hubble-3-filters.png) | 530 × 530 | 0.6 MB | [preview](objects/ic-4663/preview-hubble-3-filters.jpg) |
 | [IC 4687 triplet](objects/ic-4687-triplet/README.md) | [hubble-5-filters.png](objects/ic-4687-triplet/hubble-5-filters.png) | 3,514 × 3,514 | 40.4 MB | [preview](objects/ic-4687-triplet/preview-hubble-5-filters.jpg) |
@@ -131,6 +133,7 @@ Built by the workshop's `tools/publish.py`; do not edit by hand.
 | [Lagoon Nebula (M8) — our Hubble colour composite](objects/lagoon/README.md) | [hubble-4-filters-mosaic.png](objects/lagoon/hubble-4-filters-mosaic.png) | 4,820 × 6,080 | 40.9 MB | [preview](objects/lagoon/preview-hubble-4-filters-mosaic.jpg) |
 | [LEDA 36252](objects/leda-36252/README.md) | [hubble-7-filters.png](objects/leda-36252/hubble-7-filters.png) | 1,260 × 1,048 | 5.2 MB | [preview](objects/leda-36252/preview-hubble-7-filters.jpg) |
 | [LEDA 48062](objects/leda-48062/README.md) | [hubble-2-filters.png](objects/leda-48062/hubble-2-filters.png) | 4,010 × 2,650 | 41.7 MB | [preview](objects/leda-48062/preview-hubble-2-filters.jpg) |
+| [IC 3568 (Lemon Slice Nebula)](objects/lemon-slice-nebula/README.md) | [hubble-2-filters.png](objects/lemon-slice-nebula/hubble-2-filters.png) | 488 × 474 | 0.7 MB | [preview](objects/lemon-slice-nebula/preview-hubble-2-filters.jpg) |
 | [Leo P](objects/leo-p/README.md) | [webb-3-filters.png](objects/leo-p/webb-3-filters.png) | 1,980 × 1,994 | 18.6 MB | [preview](objects/leo-p/preview-webb-3-filters.jpg) |
 | [Little Dumbbell Nebula (M76) — our colour composite](objects/little-dumbbell/README.md) | [hubble-5-filters-mosaic.png](objects/little-dumbbell/hubble-5-filters-mosaic.png) | 7,578 × 4,782 | 30.4 MB | [preview](objects/little-dumbbell/preview-hubble-5-filters-mosaic.jpg) |
 | [Little Gem Nebula (NGC 6818) — revision 2](objects/little-gem/README.md) | [hubble-3-filters.png](objects/little-gem/hubble-3-filters.png) | 660 × 600 | 1.7 MB | [preview](objects/little-gem/preview-hubble-3-filters.jpg) |
@@ -258,6 +261,7 @@ Built by the workshop's `tools/publish.py`; do not edit by hand.
 | [NGC 5252](objects/ngc-5252/README.md) | [hubble-4-filters.png](objects/ngc-5252/hubble-4-filters.png) | 738 × 644 | 2.2 MB | [preview](objects/ngc-5252/preview-hubble-4-filters.jpg) |
 | [NGC 5256 — twin nuclei and the blue tidal arc](objects/ngc-5256/README.md) | [hubble-2-filters.png](objects/ngc-5256/hubble-2-filters.png) | 3,052 × 3,052 | 37.3 MB | [preview](objects/ngc-5256/preview-hubble-2-filters.jpg) |
 | [NGC 5331 — DS-165](objects/ngc-5331/README.md) | [hubble-2-filters.png](objects/ngc-5331/hubble-2-filters.png) | 3,134 × 3,134 | 26.0 MB | [preview](objects/ngc-5331/preview-hubble-2-filters.jpg) |
+| [NGC 5548](objects/ngc-5548/README.md) | [hubble-3-filters.png](objects/ngc-5548/hubble-3-filters.png) | 1,152 × 912 | 4.7 MB | [preview](objects/ngc-5548/preview-hubble-3-filters.jpg) |
 | [NGC 5584 – Hubble WFC3/UVIS](objects/ngc-5584/README.md) | [hubble-3-filters.png](objects/ngc-5584/hubble-3-filters.png) | 3,539 × 4,016 | 71.7 MB | [preview](objects/ngc-5584/preview-hubble-3-filters.jpg) |
 | [NGC 5793](objects/ngc-5793/README.md) | [hubble-2-filters.png](objects/ngc-5793/hubble-2-filters.png) | 3,231 × 1,352 | 18.8 MB | [preview](objects/ngc-5793/preview-hubble-2-filters.jpg) |
 | [NGC 5866 — the Spindle Galaxy](objects/ngc-5866/README.md) | [hubble-3-filters.png](objects/ngc-5866/hubble-3-filters.png) | 3,166 × 3,716 | 56.0 MB | [preview](objects/ngc-5866/preview-hubble-3-filters.jpg) |
@@ -332,6 +336,7 @@ Built by the workshop's `tools/publish.py`; do not edit by hand.
 | [UGC 2885](objects/ugc-2885/README.md) | [ugc-2885-hubble-3-filters-full.png](https://github.com/allgoody/deep-sky-composites/releases/download/v1.54.0/ugc-2885-hubble-3-filters-full.png) | 7,374 × 2,770 | 99.7 MB | [preview](objects/ugc-2885/preview-hubble-3-filters.jpg) |
 | [UGC 4305 – Holmberg II](objects/ugc-4305/README.md) | [hubble-4-filters.png](objects/ugc-4305/hubble-4-filters.png) | 3,672 × 3,610 | 67.8 MB | [preview](objects/ugc-4305/preview-hubble-4-filters.jpg) |
 | [UGC 5101 / DS-255](objects/ugc-5101/README.md) | [hubble-2-filters.png](objects/ugc-5101/hubble-2-filters.png) | 2,940 × 2,940 | 31.5 MB | [preview](objects/ugc-5101/preview-hubble-2-filters.jpg) |
+| [UGC 5139 (Holmberg I) – five Hubble bands](objects/ugc-5139/README.md) | [hubble-5-filters.png](objects/ugc-5139/hubble-5-filters.png) | 3,640 × 3,030 | 55.0 MB | [preview](objects/ugc-5139/preview-hubble-5-filters.jpg) |
 | [UGC 685](objects/ugc-685/README.md) | [hubble-5-filters.png](objects/ugc-685/hubble-5-filters.png) | 2,650 × 1,790 | 23.7 MB | [preview](objects/ugc-685/preview-hubble-5-filters.jpg) |
 | [UGC 7342](objects/ugc-7342/README.md) | [hubble-4-filters.png](objects/ugc-7342/hubble-4-filters.png) | 1,529 × 1,424 | 8.0 MB | [preview](objects/ugc-7342/preview-hubble-4-filters.jpg) |
 | [UGC 8091 (GR 8) – Hubble ultraviolet, optical and line emission](objects/ugc-8091/README.md) | [hubble-6-filters.png](objects/ugc-8091/hubble-6-filters.png) | 3,326 × 1,913 | 31.4 MB | [preview](objects/ugc-8091/preview-hubble-6-filters.jpg) |
