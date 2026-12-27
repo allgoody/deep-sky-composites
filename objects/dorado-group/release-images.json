@@ -1,0 +1,22 @@
+[
+  {
+    "role": "Master",
+    "source": "euclid/out/euclid-vis-nisp-4-bands.png",
+    "name": "dorado-group-euclid-vis-nisp-4-bands-full.png",
+    "url": "https://github.com/allgoody/deep-sky-composites/releases/download/v1.62.0/dorado-group-euclid-vis-nisp-4-bands-full.png",
+    "width": 8200,
+    "height": 8200,
+    "bytes": 323713323,
+    "sha256": "7505ea6a244d10d4222bd5f0a55da4f7362b23494de0bf21430a1a90016c33a5"
+  },
+  {
+    "role": "Measured-only control",
+    "source": "euclid/out/measured-only.png",
+    "name": "dorado-group-euclid-measured-only.png",
+    "url": "https://github.com/allgoody/deep-sky-composites/releases/download/v1.62.0/dorado-group-euclid-measured-only.png",
+    "width": 8200,
+    "height": 8200,
+    "bytes": 323818661,
+    "sha256": "ad52521b83f2acffac93b1aae41918a4da70274f6baee4ad5049863fcea72b3e"
+  }
+]
