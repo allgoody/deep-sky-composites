@@ -1,0 +1,22 @@
+[
+  {
+    "role": "Master",
+    "source": "webb/out/webb-11-filters.png",
+    "name": "sagittarius-b2-webb-11-filters-full.png",
+    "url": "https://github.com/allgoody/deep-sky-composites/releases/download/v1.61.0/sagittarius-b2-webb-11-filters-full.png",
+    "width": 11208,
+    "height": 4829,
+    "bytes": 283127950,
+    "sha256": "4296051df0bc610e1d77643b55185ba5548b0e6ee5116dd3b24ced25511aefa4"
+  },
+  {
+    "role": "Measured-only control",
+    "source": "webb/out/measured-only.png",
+    "name": "sagittarius-b2-webb-measured-only.png",
+    "url": "https://github.com/allgoody/deep-sky-composites/releases/download/v1.61.0/sagittarius-b2-webb-measured-only.png",
+    "width": 11208,
+    "height": 4829,
+    "bytes": 283009892,
+    "sha256": "90b24f9f7faa96bc1ed987c51bbac6b4159d5c52b275944776a23c73df62e44d"
+  }
+]

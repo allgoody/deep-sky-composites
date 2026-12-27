@@ -1,0 +1,22 @@
+[
+  {
+    "role": "Master",
+    "source": "euclid/out/euclid-vis-nisp-4-bands.png",
+    "name": "ic-342-euclid-vis-nisp-4-bands-full.png",
+    "url": "https://github.com/allgoody/deep-sky-composites/releases/download/v1.61.0/ic-342-euclid-vis-nisp-4-bands-full.png",
+    "width": 8200,
+    "height": 8200,
+    "bytes": 314331473,
+    "sha256": "2c9f963a90d672be5b16e60c124920b8faa8a3940e0d160d4656b7c1431d5dd4"
+  },
+  {
+    "role": "Measured-only control",
+    "source": "euclid/out/measured-only.png",
+    "name": "ic-342-euclid-measured-only.png",
+    "url": "https://github.com/allgoody/deep-sky-composites/releases/download/v1.61.0/ic-342-euclid-measured-only.png",
+    "width": 8200,
+    "height": 8200,
+    "bytes": 314368975,
+    "sha256": "d9be3154a915495eae491c5c97e5999c2f325d065a7ccfc13bd3c182511f579b"
+  }
+]
