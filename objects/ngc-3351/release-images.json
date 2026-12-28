@@ -1,0 +1,22 @@
+[
+  {
+    "role": "Master",
+    "name": "ngc-3351-webb-8-filters-full.png",
+    "width": 6976,
+    "height": 4068,
+    "source": "webb/out/webb-8-filters.png",
+    "sha256": "01aabdb0f4345c5486a525571639796cac739eda8676463834ffa3f8a0b86003",
+    "bytes": 140148061,
+    "url": "https://github.com/allgoody/deep-sky-composites/releases/download/v1.71.0/ngc-3351-webb-8-filters-full.png"
+  },
+  {
+    "role": "Measured-only control",
+    "name": "ngc-3351-webb-measured-only.png",
+    "width": 6976,
+    "height": 4068,
+    "source": "webb/out/measured-only.png",
+    "sha256": "872c685858d42f2d1de95b63d74cb22605d208483511f07dd47cd65383b12604",
+    "bytes": 140146662,
+    "url": "https://github.com/allgoody/deep-sky-composites/releases/download/v1.71.0/ngc-3351-webb-measured-only.png"
+  }
+]

@@ -1,0 +1,43 @@
+[
+  {
+    "role": "Master",
+    "name": "north-ecliptic-pole-time-domain-field-webb-8-filters-full.png",
+    "width": 14570,
+    "height": 6178,
+    "source": "webb/out/webb-8-filters.png",
+    "sha256": "f573c4d5a0872ee41644e7c01bc652a8239755f475d8c23856c31d819ad2a7d4",
+    "bytes": 229421617,
+    "url": "https://github.com/allgoody/deep-sky-composites/releases/download/v1.71.0/north-ecliptic-pole-time-domain-field-webb-8-filters-full.png"
+  },
+  {
+    "role": "Measured-only control",
+    "name": "north-ecliptic-pole-time-domain-field-webb-measured-only.png",
+    "width": 14570,
+    "height": 6178,
+    "source": "webb/out/measured-only.png",
+    "sha256": "c73ce4c2d68a119e31565980384d3afcf07b578c23f9ea54d5a7a83a92222eb8",
+    "bytes": 229387126,
+    "url": "https://github.com/allgoody/deep-sky-composites/releases/download/v1.71.0/north-ecliptic-pole-time-domain-field-webb-measured-only.png"
+  },
+  {
+    "role": "Rectangular panorama",
+    "name": "north-ecliptic-pole-time-domain-field-webb-8-filters-panorama.png",
+    "width": 12544,
+    "height": 2944,
+    "source": "webb/out/webb-8-filters-panorama.png",
+    "sha256": "e5c4d81c3c66e6640a98e2ba6619c76123640afaeb0e5b6d5665b43739406648",
+    "bytes": 138629619,
+    "url": "https://github.com/allgoody/deep-sky-composites/releases/download/v1.71.0/north-ecliptic-pole-time-domain-field-webb-8-filters-panorama.png",
+    "catalogue_label": "Rectangular panorama"
+  },
+  {
+    "role": "Central detail",
+    "name": "north-ecliptic-pole-time-domain-field-webb-8-filters-detail.png",
+    "width": 2048,
+    "height": 1536,
+    "source": "webb/out/webb-8-filters-detail.png",
+    "sha256": "2b8b201e8624659116602337cd9d13ec9acffa387bca8fd5d4b9f907bfbc4946",
+    "bytes": 11966982,
+    "url": "https://github.com/allgoody/deep-sky-composites/releases/download/v1.71.0/north-ecliptic-pole-time-domain-field-webb-8-filters-detail.png"
+  }
+]
