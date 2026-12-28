@@ -1,0 +1,22 @@
+[
+  {
+    "role": "Master",
+    "name": "ngc-7129-webb-6-filters-full.png",
+    "width": 11862,
+    "height": 11060,
+    "source": "webb/out/webb-6-filters.png",
+    "sha256": "97b01cb0783e5bf214b18ad69dc30c84c2f65ad6eeafd706c4ea13ce837226b7",
+    "bytes": 631513103,
+    "url": "https://github.com/allgoody/deep-sky-composites/releases/download/v1.65.0/ngc-7129-webb-6-filters-full.png"
+  },
+  {
+    "role": "Measured-only control",
+    "name": "ngc-7129-webb-measured-only.png",
+    "width": 11862,
+    "height": 11060,
+    "source": "webb/out/measured-only.png",
+    "sha256": "2f96534d74bd1bc29e62be76647d37f247ed154d11e1ae3fea39369bb770c400",
+    "bytes": 631472726,
+    "url": "https://github.com/allgoody/deep-sky-composites/releases/download/v1.65.0/ngc-7129-webb-measured-only.png"
+  }
+]
