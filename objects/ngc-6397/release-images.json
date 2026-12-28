@@ -1,0 +1,42 @@
+[
+  {
+    "role": "Master",
+    "name": "ngc-6397-euclid-4-filters-full.png",
+    "width": 8200,
+    "height": 8200,
+    "source": "euclid/out/euclid-4-filters.png",
+    "sha256": "a259eb2fe7912894bdf50f6a9439e4d02de048b349301fdb5a7593efba796dd7",
+    "bytes": 324622036,
+    "url": "https://github.com/allgoody/deep-sky-composites/releases/download/v1.69.0/ngc-6397-euclid-4-filters-full.png"
+  },
+  {
+    "role": "Measured-only control",
+    "name": "ngc-6397-euclid-measured-only.png",
+    "width": 8200,
+    "height": 8200,
+    "source": "euclid/out/measured-only.png",
+    "sha256": "db674a289b8648cbf29740f90ef1be06818fc50eda7a929c6402760864d77da9",
+    "bytes": 324403078,
+    "url": "https://github.com/allgoody/deep-sky-composites/releases/download/v1.69.0/ngc-6397-euclid-measured-only.png"
+  },
+  {
+    "role": "Central detail",
+    "name": "ngc-6397-euclid-4-filters-detail.png",
+    "width": 15000,
+    "height": 15000,
+    "source": "euclid/out/euclid-4-filters-detail.png",
+    "sha256": "b2aa9a20d20be9b56d76a5e07742a0b9050f3f375e2e0bec0b514972c09f5ed3",
+    "bytes": 1086492622,
+    "url": "https://github.com/allgoody/deep-sky-composites/releases/download/v1.69.0/ngc-6397-euclid-4-filters-detail.png"
+  },
+  {
+    "role": "Detail support",
+    "name": "ngc-6397-euclid-detail-support.png",
+    "width": 15000,
+    "height": 15000,
+    "source": "euclid/out/detail-support.png",
+    "sha256": "fbdeb7798c07f9b026f9366566ed48b37e9bf9957aabc10fd4453fe8033ec67e",
+    "bytes": 2136683,
+    "url": "https://github.com/allgoody/deep-sky-composites/releases/download/v1.69.0/ngc-6397-euclid-detail-support.png"
+  }
+]
