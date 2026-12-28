@@ -1,0 +1,22 @@
+[
+  {
+    "role": "Master",
+    "name": "ngc-5068-webb-8-filters-full.png",
+    "width": 7020,
+    "height": 3964,
+    "source": "webb/out/webb-8-filters.png",
+    "sha256": "235dff360f505b0b80438eebc9562938f34a797a3ef2ed9dbfcb2ee9ac00862f",
+    "bytes": 139513619,
+    "url": "https://github.com/allgoody/deep-sky-composites/releases/download/v1.73.0/ngc-5068-webb-8-filters-full.png"
+  },
+  {
+    "role": "Measured-only control",
+    "name": "ngc-5068-webb-measured-only.png",
+    "width": 7020,
+    "height": 3964,
+    "source": "webb/out/measured-only.png",
+    "sha256": "08f63dbc1fb023644e6c28117034dd30c674a5cd72e9df211fb216a18d285ccb",
+    "bytes": 139513275,
+    "url": "https://github.com/allgoody/deep-sky-composites/releases/download/v1.73.0/ngc-5068-webb-measured-only.png"
+  }
+]
