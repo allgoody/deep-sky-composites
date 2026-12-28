@@ -1,0 +1,22 @@
+[
+  {
+    "role": "Master",
+    "name": "cosmic-reef-hubble-4-filters-full.png",
+    "width": 16683,
+    "height": 11670,
+    "source": "hubble/out/hubble-4-filters.png",
+    "sha256": "770484e1c79634ee935785566f7265fee129691a0c73c7102f7c38b21748de13",
+    "bytes": 806373246,
+    "url": "https://github.com/allgoody/deep-sky-composites/releases/download/v1.67.0/cosmic-reef-hubble-4-filters-full.png"
+  },
+  {
+    "role": "Measured-only control",
+    "name": "cosmic-reef-hubble-measured-only.png",
+    "width": 16683,
+    "height": 11670,
+    "source": "hubble/out/measured-only.png",
+    "sha256": "753a6759402c96d0be45e9f3f7dec49ee9010f03d3694c8108d2b6acfc54ac5c",
+    "bytes": 802237032,
+    "url": "https://github.com/allgoody/deep-sky-composites/releases/download/v1.67.0/cosmic-reef-hubble-measured-only.png"
+  }
+]
