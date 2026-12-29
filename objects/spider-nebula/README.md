@@ -28,6 +28,6 @@ The [CDS/P/allWISE/color survey comparison](https://alasky.cds.unistra.fr/hips-i
 
 ## Reproduction
 
-The workshop records input checksums, crop coordinates, scale parameters and coverage in wise/out/processing.json. Restore the four intensity FITS, prefetch-provenance.json, official.jpg and upper-reference.json under wise/src-images.  From the workshop root run
+The workshop records input checksums, crop coordinates, scale parameters and coverage in wise/out/processing.json. Restore the four intensity FITS, prefetch-provenance.json, official.jpg and upper-reference.json under wise/src-images. From the workshop root run
 
-    ..\.venv-composites\Scripts\python.exe -I tools/combine_week4_526_528_534.py 573 --render --export
+    ..\.venv-composites\Scripts\python.exe -I tools/combine_week4_569_570_573.py 573 --render --export
