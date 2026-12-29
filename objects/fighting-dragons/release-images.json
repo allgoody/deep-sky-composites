@@ -1,0 +1,22 @@
+[
+  {
+    "role": "Master",
+    "name": "fighting-dragons-vista-3-filters-full.png",
+    "width": 11354,
+    "height": 11822,
+    "source": "vista/out/vista-3-filters.png",
+    "sha256": "408852c12b92be73bbe83c4cc0617e6873b878409a8daa4df390d905b10546f3",
+    "bytes": 806645494,
+    "url": "https://github.com/allgoody/deep-sky-composites/releases/download/v1.86.0/fighting-dragons-vista-3-filters-full.png"
+  },
+  {
+    "role": "Measured-only control",
+    "name": "fighting-dragons-vista-measured-only.png",
+    "width": 11354,
+    "height": 11822,
+    "source": "vista/out/measured-only.png",
+    "sha256": "b801431a64dc680204fb7d441a9619e9a422693170ba42a31c09a1f127993f70",
+    "bytes": 806645494,
+    "url": "https://github.com/allgoody/deep-sky-composites/releases/download/v1.86.0/fighting-dragons-vista-measured-only.png"
+  }
+]
