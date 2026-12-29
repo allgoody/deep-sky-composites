@@ -212,6 +212,7 @@ Built by the workshop's `tools/publish.py`; do not edit by hand.
 | [Little Dumbbell Nebula (M76) — our colour composite](objects/little-dumbbell/README.md) | [hubble-5-filters-mosaic.png](objects/little-dumbbell/hubble-5-filters-mosaic.png) | 7,578 × 4,782 | 30.4 MB | [preview](objects/little-dumbbell/preview-hubble-5-filters-mosaic.jpg) |
 | [Little Gem Nebula (NGC 6818) — revision 2](objects/little-gem/README.md) | [hubble-3-filters.png](objects/little-gem/hubble-3-filters.png) | 660 × 600 | 1.7 MB | [preview](objects/little-gem/preview-hubble-3-filters.jpg) |
 | [Little Ghost Nebula — NGC 6369](objects/little-ghost-nebula/README.md) | [hubble-6-filters.png](objects/little-ghost-nebula/hubble-6-filters.png) | 707 × 707 | 2.2 MB | [preview](objects/little-ghost-nebula/preview-hubble-6-filters.jpg) |
+| [DS-582 · Little Rosette](objects/little-rosette/README.md) | [wise-4-filters.png](objects/little-rosette/wise-4-filters.png) | 1,500 × 1,380 | 9.5 MB | [preview](objects/little-rosette/preview-wise-4-filters.jpg) |
 | [DS-334 · LMC N79 · S1](objects/lmc-n79/README.md) | [webb-4-filters.png](objects/lmc-n79/webb-4-filters.png) | 1,042 × 1,279 | 6.8 MB | [preview](objects/lmc-n79/preview-webb-4-filters.jpg) |
 | [Lobster Nebula](objects/lobster-nebula/README.md) | [eso-3-filters.png](objects/lobster-nebula/eso-3-filters.png) | 2,140 × 2,140 | 21.3 MB | [preview](objects/lobster-nebula/preview-eso-3-filters.jpg) |
 | [Lynds 483 • DS-150](objects/lynds-483/README.md) | [webb-5-filters.png](objects/lynds-483/webb-5-filters.png) | 4,296 × 4,548 | 86.1 MB | [preview](objects/lynds-483/preview-webb-5-filters.jpg) |
@@ -475,7 +476,12 @@ Built by the workshop's `tools/publish.py`; do not edit by hand.
 | [Serpens Nebula (Serpens Main)](objects/serpens/README.md) | [webb-4-filters.png](objects/serpens/webb-4-filters.png) | 4,768 × 3,840 | 21.7 MB | [preview](objects/serpens/preview-webb-4-filters.jpg) |
 | [Seyfert's Sextet (Hickson Compact Group 79)](objects/seyferts-sextet/README.md) | [hubble-4-filters.png](objects/seyferts-sextet/hubble-4-filters.png) | 3,276 × 3,068 | 2.5 MB | [preview](objects/seyferts-sextet/preview-hubble-4-filters.jpg) |
 | [Sharpless 2-106 (S106) — Hubble](objects/sh2-106/README.md) | [hubble-3-filters.png](objects/sh2-106/hubble-3-filters.png) | 3,728 × 3,040 | 12.5 MB | [preview](objects/sh2-106/preview-hubble-3-filters.jpg) |
+| [DS-575 · Sh2-112](objects/sh2-112/README.md) | [wise-4-filters.png](objects/sh2-112/wise-4-filters.png) | 1,240 × 1,260 | 7.2 MB | [preview](objects/sh2-112/preview-wise-4-filters.jpg) |
+| [DS-586 · Sh2-173](objects/sh2-173/README.md) | [wise-4-filters.png](objects/sh2-173/wise-4-filters.png) | 1,820 × 1,750 | 14.4 MB | [preview](objects/sh2-173/preview-wise-4-filters.jpg) |
+| [DS-587 · Sh2-228](objects/sh2-228/README.md) | [wise-4-filters.png](objects/sh2-228/wise-4-filters.png) | 1,220 × 1,170 | 6.2 MB | [preview](objects/sh2-228/preview-wise-4-filters.jpg) |
+| [DS-588 · Sh2-232](objects/sh2-232/README.md) | [wise-4-filters.png](objects/sh2-232/wise-4-filters.png) | 1,850 × 1,550 | 12.9 MB | [preview](objects/sh2-232/preview-wise-4-filters.jpg) |
 | [DS-534 · Sh2-235](objects/sh2-235/README.md) | [wise-4-filters.png](objects/sh2-235/wise-4-filters.png) | 1,004 × 720 | 3.2 MB | [preview](objects/sh2-235/preview-wise-4-filters.jpg) |
+| [DS-591 · Sh2-241](objects/sh2-241/README.md) | [wise-4-filters.png](objects/sh2-241/wise-4-filters.png) | 1,120 × 924 | 4.6 MB | [preview](objects/sh2-241/preview-wise-4-filters.jpg) |
 | [Sh2-284 — the bipolar jet of S284p1](objects/sh2-284/README.md) | [webb-6-filters.png](objects/sh2-284/webb-6-filters.png) | 2,896 × 2,866 | 38.7 MB | [preview](objects/sh2-284/preview-webb-6-filters.jpg) |
 | [DS-569 · Sh2-301 (Gum 5)](objects/sh2-301/README.md) | [wise-4-filters.png](objects/sh2-301/wise-4-filters.png) | 1,092 × 1,092 | 5.4 MB | [preview](objects/sh2-301/preview-wise-4-filters.jpg) |
 | [DS-528 · Sh2-90](objects/sh2-90/README.md) | [wise-4-filters.png](objects/sh2-90/wise-4-filters.png) | 994 × 994 | 4.8 MB | [preview](objects/sh2-90/preview-wise-4-filters.jpg) |
