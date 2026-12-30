@@ -1,0 +1,22 @@
+[
+  {
+    "role": "Master",
+    "name": "dark-tower-vst-4-bands.png",
+    "source": "vst/out/vst-4-bands.png",
+    "width": 6808,
+    "height": 6336,
+    "bytes": 230013294,
+    "sha256": "4ad502e7db56df8f805f508fbf5d3377a3e359ed229bf0603d49a2d632c898b9",
+    "url": "https://github.com/allgoody/deep-sky-composites/releases/download/v1.106.0/dark-tower-vst-4-bands.png"
+  },
+  {
+    "role": "Measured-only control",
+    "name": "dark-tower-measured-only.png",
+    "source": "vst/out/measured-only.png",
+    "width": 6808,
+    "height": 6336,
+    "bytes": 204891137,
+    "sha256": "b9966e0c1f261fadb6ce69e89f5e424590cefdb93bdf5a21e384005a62711c37",
+    "url": "https://github.com/allgoody/deep-sky-composites/releases/download/v1.106.0/dark-tower-measured-only.png"
+  }
+]
