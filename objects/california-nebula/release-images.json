@@ -1,0 +1,22 @@
+[
+  {
+    "role": "Master",
+    "name": "california-nebula-wise-4-filters.png",
+    "width": 8240,
+    "height": 4950,
+    "source": "wise/out/wise-4-filters.png",
+    "sha256": "b7a33f7d3214e927ff7e4b92b7623e69628bf47188bcaa86e9a4b1688ad813b4",
+    "bytes": 173756484,
+    "url": "https://github.com/allgoody/deep-sky-composites/releases/download/v1.98.0/california-nebula-wise-4-filters.png"
+  },
+  {
+    "role": "Measured-only control",
+    "name": "california-nebula-wise-measured-only.png",
+    "width": 8240,
+    "height": 4950,
+    "source": "wise/out/measured-only.png",
+    "sha256": "a2cf78b53dc406c51268b8d5dfacb6bfe86f88b1d3976cecb4349b83be2d8e04",
+    "bytes": 167429718,
+    "url": "https://github.com/allgoody/deep-sky-composites/releases/download/v1.98.0/california-nebula-wise-measured-only.png"
+  }
+]

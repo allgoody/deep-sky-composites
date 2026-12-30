@@ -1,0 +1,22 @@
+[
+  {
+    "role": "Master",
+    "name": "soul-nebula-wise-4-filters.png",
+    "width": 7100,
+    "height": 4664,
+    "source": "wise/out/wise-4-filters.png",
+    "sha256": "b0a030354b6d85c5f66e7c1cf4e6bbb3b8671f494b43dcd8496d68f2d4ccd8a0",
+    "bytes": 144569546,
+    "url": "https://github.com/allgoody/deep-sky-composites/releases/download/v1.98.0/soul-nebula-wise-4-filters.png"
+  },
+  {
+    "role": "Measured-only control",
+    "name": "soul-nebula-wise-measured-only.png",
+    "width": 7100,
+    "height": 4664,
+    "source": "wise/out/measured-only.png",
+    "sha256": "955bedcea4f1fb1f3a77bfa4b742a61544a50853108128a80c8eacdee22bf793",
+    "bytes": 138179963,
+    "url": "https://github.com/allgoody/deep-sky-composites/releases/download/v1.98.0/soul-nebula-wise-measured-only.png"
+  }
+]
