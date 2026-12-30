@@ -1,0 +1,22 @@
+[
+  {
+    "role": "Master",
+    "name": "gamma-cygni-nebula-wise-4-filters.png",
+    "width": 7600,
+    "height": 7100,
+    "source": "wise/out/wise-4-filters.png",
+    "sha256": "e4ce731acd30d6fe6c288bc3315f91d380d64af3e209cb543a0e1e1b2256b73a",
+    "bytes": 250444769,
+    "url": "https://github.com/allgoody/deep-sky-composites/releases/download/v1.101.0/gamma-cygni-nebula-wise-4-filters.png"
+  },
+  {
+    "role": "Measured-only control",
+    "name": "gamma-cygni-nebula-wise-measured-only.png",
+    "width": 7600,
+    "height": 7100,
+    "source": "wise/out/measured-only.png",
+    "sha256": "16b43ac57bf1c2c3cc801f6dc5671230ca191e7c3777e2cf4264ee006f1a99d5",
+    "bytes": 244812504,
+    "url": "https://github.com/allgoody/deep-sky-composites/releases/download/v1.101.0/gamma-cygni-nebula-wise-measured-only.png"
+  }
+]
