@@ -1,0 +1,22 @@
+[
+  {
+    "role": "Master",
+    "name": "heart-nebula-wise-4-filters.png",
+    "width": 6480,
+    "height": 6000,
+    "source": "wise/out/wise-4-filters.png",
+    "sha256": "df5974796c1284e6c1968a18320aabdc0591f55644142d5df49bbb730d3aa5ca",
+    "bytes": 171753931,
+    "url": "https://github.com/allgoody/deep-sky-composites/releases/download/v1.97.0/heart-nebula-wise-4-filters.png"
+  },
+  {
+    "role": "Measured-only control",
+    "name": "heart-nebula-wise-measured-only.png",
+    "width": 6480,
+    "height": 6000,
+    "source": "wise/out/measured-only.png",
+    "sha256": "4b5118000c30ac620fd8a6a7afc60907b357de3f4a3bc8041e091a6adfe8b999",
+    "bytes": 167003140,
+    "url": "https://github.com/allgoody/deep-sky-composites/releases/download/v1.97.0/heart-nebula-wise-measured-only.png"
+  }
+]
