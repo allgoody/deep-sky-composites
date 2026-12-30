@@ -60,6 +60,7 @@ Built by the workshop's `tools/publish.py`; do not edit by hand.
 | [Arp 87 — NGC 3808 and NGC 3808B](objects/arp-87/README.md) | [hubble-4-filters.png](objects/arp-87/hubble-4-filters.png) | 2,302 × 1,176 | 1.7 MB | [preview](objects/arp-87/preview-hubble-4-filters.jpg) |
 | [DS-293 · Arp 93 · NGC 7284 and NGC 7285](objects/arp-93/README.md) | [vst-4-filters.png](objects/arp-93/vst-4-filters.png) | 2,030 × 1,930 | 12.5 MB | [preview](objects/arp-93/preview-vst-4-filters.jpg) |
 | [AU Microscopii · edge-on debris disk](objects/au-microscopii/README.md) | [webb-2-filters.png](objects/au-microscopii/webb-2-filters.png) | 196 × 128 | 0.1 MB | [preview](objects/au-microscopii/preview-webb-2-filters.jpg) |
+| [DS-571 · Barnard 35A](objects/barnard-35a/README.md) | [spitzer-4-filters.png](objects/barnard-35a/spitzer-4-filters.png) | 460 × 600 | 1.3 MB | [preview](objects/barnard-35a/preview-spitzer-4-filters.jpg) |
 | [DS-343 · Barnard 68 · Infrared](objects/barnard-68/README.md) | [eso-3-filters-infrared.png](objects/barnard-68/eso-3-filters-infrared.png) | 856 × 858 | 2.9 MB | [preview](objects/barnard-68/preview-eso-3-filters-infrared.jpg) |
 | [DS-343 · Barnard 68 · Optical](objects/barnard-68/README.md) | [eso-3-filters.png](objects/barnard-68/eso-3-filters.png) | 1,370 × 1,374 | 7.3 MB | [preview](objects/barnard-68/preview-eso-3-filters.jpg) |
 | [Beta Pictoris · Hubble ACS/HRC · 1 October 2003](objects/beta-pictoris/README.md) | [hubble-3-filters.png](objects/beta-pictoris/hubble-3-filters.png) | 908 × 216 | 0.7 MB | [preview](objects/beta-pictoris/preview-hubble-3-filters.jpg) |
@@ -199,6 +200,7 @@ Built by the workshop's `tools/publish.py`; do not edit by hand.
 | [IC 559](objects/ic-559/README.md) | [hubble-5-filters.png](objects/ic-559/hubble-5-filters.png) | 2,270 × 1,752 | 18.9 MB | [preview](objects/ic-559/preview-hubble-5-filters.jpg) |
 | [IC 883 (Arp 193) · DS-271](objects/ic-883/README.md) | [hubble-2-filters.png](objects/ic-883/hubble-2-filters.png) | 3,296 × 3,296 | 45.7 MB | [preview](objects/ic-883/preview-hubble-2-filters.jpg) |
 | [II Zw 096 · Galactic Get-Together](objects/ii-zw-096/README.md) | [webb-7-filters.png](objects/ii-zw-096/webb-7-filters.png) | 3,000 × 2,400 | 3.9 MB | [preview](objects/ii-zw-096/preview-webb-7-filters.jpg) |
+| [DS-484 · IRAM 04191+1522](objects/iram-04191-1522/README.md) | [spitzer-4-filters.png](objects/iram-04191-1522/spitzer-4-filters.png) | 234 × 228 | 0.2 MB | [preview](objects/iram-04191-1522/preview-spitzer-4-filters.jpg) |
 | [DS-302 · IRAS 06076−2139](objects/iras-06076-2139/README.md) | [hubble-3-filters.png](objects/iras-06076-2139/hubble-3-filters.png) | 3,878 × 3,211 | 53.3 MB | [preview](objects/iras-06076-2139/preview-hubble-3-filters.jpg) |
 | [DS-336 · IRAS 14568−6304](objects/iras-14568-6304/README.md) | [hubble-2-filters.png](objects/iras-14568-6304/hubble-2-filters.png) | 3,909 × 1,776 | 31.7 MB | [preview](objects/iras-14568-6304/preview-hubble-2-filters.jpg) |
 | [IRAS 18090+0130](objects/iras-18090-0130/README.md) | [hubble-2-filters.png](objects/iras-18090-0130/hubble-2-filters.png) | 2,784 × 2,784 | 35.2 MB | [preview](objects/iras-18090-0130/preview-hubble-2-filters.jpg) |
@@ -217,7 +219,10 @@ Built by the workshop's `tools/publish.py`; do not edit by hand.
 | [Kohoutek 4-55 — oxygen core and nitrogen shell](objects/kohoutek-4-55/README.md) | [hubble-3-filters.png](objects/kohoutek-4-55/hubble-3-filters.png) | 612 × 702 | 1.5 MB | [preview](objects/kohoutek-4-55/preview-hubble-3-filters.jpg) |
 | [Lynds Dark Nebula 1221](objects/l1221/README.md) | [spitzer-3-filters.png](objects/l1221/spitzer-3-filters.png) | 316 × 316 | 0.5 MB | [preview](objects/l1221/preview-spitzer-3-filters.jpg) |
 | [DS-426 · L1228](objects/l1228/README.md) | [spitzer-4-filters.png](objects/l1228/spitzer-4-filters.png) | 440 × 350 | 0.7 MB | [preview](objects/l1228/preview-spitzer-4-filters.jpg) |
+| [DS-567 · L1521F](objects/l1521f/README.md) | [spitzer-4-filters.png](objects/l1521f/spitzer-4-filters.png) | 194 × 220 | 0.2 MB | [preview](objects/l1521f/preview-spitzer-4-filters.jpg) |
 | [L1527 · The Cosmic Hourglass](objects/l1527/README.md) | [webb-4-filters.png](objects/l1527/webb-4-filters.png) | 4,373 × 4,462 | 11.6 MB | [preview](objects/l1527/preview-webb-4-filters.jpg) |
+| [DS-466 · L1772](objects/l1772/README.md) | [spitzer-4-filters.png](objects/l1772/spitzer-4-filters.png) | 440 × 354 | 0.8 MB | [preview](objects/l1772/preview-spitzer-4-filters.jpg) |
+| [DS-578 · L43](objects/l43/README.md) | [spitzer-4-filters.png](objects/l43/spitzer-4-filters.png) | 680 × 380 | 1.2 MB | [preview](objects/l43/preview-spitzer-4-filters.jpg) |
 | [Lagoon Nebula (M8) — our Hubble colour composite](objects/lagoon/README.md) | [hubble-4-filters-mosaic.png](objects/lagoon/hubble-4-filters-mosaic.png) | 4,820 × 6,080 | 40.9 MB | [preview](objects/lagoon/preview-hubble-4-filters-mosaic.jpg) |
 | [LEDA 36252](objects/leda-36252/README.md) | [hubble-7-filters.png](objects/leda-36252/hubble-7-filters.png) | 1,260 × 1,048 | 5.2 MB | [preview](objects/leda-36252/preview-hubble-7-filters.jpg) |
 | [LEDA 48062](objects/leda-48062/README.md) | [hubble-2-filters.png](objects/leda-48062/hubble-2-filters.png) | 4,010 × 2,650 | 41.7 MB | [preview](objects/leda-48062/preview-hubble-2-filters.jpg) |
@@ -519,6 +524,7 @@ Built by the workshop's `tools/publish.py`; do not edit by hand.
 | [SMACS 0723 - Webb's First Deep Field](objects/smacs-0723/README.md) | [webb-6-filters.png](objects/smacs-0723/webb-6-filters.png) | 4,272 × 4,360 | 11.7 MB | [preview](objects/smacs-0723/preview-webb-6-filters.jpg) |
 | [DS-340 · SMC N81](objects/smc-n81/README.md) | [hubble-4-filters.png](objects/smc-n81/hubble-4-filters.png) | 720 × 724 | 2.1 MB | [preview](objects/smc-n81/preview-hubble-4-filters.jpg) |
 | [SN 1006, northwest shock front](objects/sn-1006/README.md) | [hubble-4-filters.png](objects/sn-1006/hubble-4-filters.png) | 2,560 × 1,440 | 1.3 MB | [preview](objects/sn-1006/preview-hubble-4-filters.jpg) |
+| [DS-444 · Snake Nebula (Barnard 72)](objects/snake-nebula/README.md) | [spitzer-4-filters.png](objects/snake-nebula/spitzer-4-filters.png) | 672 × 344 | 1.2 MB | [preview](objects/snake-nebula/preview-spitzer-4-filters.jpg) |
 | [SNR 0454-67.2](objects/snr-0454-67.2/README.md) | [hubble-4-filters.png](objects/snr-0454-67.2/hubble-4-filters.png) | 3,858 × 3,989 | 20.6 MB | [preview](objects/snr-0454-67.2/preview-hubble-4-filters.jpg) |
 | [SNR 0509-67.5 in the Large Magellanic Cloud](objects/snr-0509-67.5/README.md) | [hubble-4-filters.png](objects/snr-0509-67.5/hubble-4-filters.png) | 1,856 × 1,444 | 1.9 MB | [preview](objects/snr-0509-67.5/preview-hubble-4-filters.jpg) |
 | [SNR B0519−69.0](objects/snr-0519-69.0/README.md) | [hubble-2-filters.png](objects/snr-0519-69.0/hubble-2-filters.png) | 3,840 × 1,800 | 35.7 MB | [preview](objects/snr-0519-69.0/preview-hubble-2-filters.jpg) |
