@@ -91,12 +91,15 @@ Built by the workshop's `tools/publish.py`; do not edit by hand.
 | [DS-583 · CB 68](objects/cb-68/README.md) | [spitzer-4-filters.png](objects/cb-68/spitzer-4-filters.png) | 446 × 352 | 0.7 MB | [preview](objects/cb-68/preview-spitzer-4-filters.jpg) |
 | [DS-365 · CEERS field](objects/ceers-field/README.md) | [webb-6-filters.png](objects/ceers-field/webb-6-filters.png) | 3,600 × 3,600 | 41.6 MB | [preview](objects/ceers-field/preview-webb-6-filters.jpg) |
 | [Centaurus A (NGC 5128) — the dust lane](objects/centaurus-a/README.md) | [hubble-7-filters.png](objects/centaurus-a/hubble-7-filters.png) | 3,840 × 3,980 | 24.2 MB | [preview](objects/centaurus-a/preview-hubble-7-filters.jpg) |
+| [DS-490 · Cepheus A](objects/cepheus-a/README.md) | [spitzer-4-filters.png](objects/cepheus-a/spitzer-4-filters.png) | 1,550 × 1,110 | 7.5 MB | [preview](objects/cepheus-a/preview-spitzer-4-filters.jpg) |
+| [DS-496 · Cepheus C](objects/cepheus-c/README.md) | [spitzer-4-filters.png](objects/cepheus-c/spitzer-4-filters.png) | 1,230 × 1,150 | 6.6 MB | [preview](objects/cepheus-c/preview-spitzer-4-filters.jpg) |
 | [DS-485 · Cepheus Ghost Nebula](objects/cepheus-ghost-nebula/README.md) | [wise-4-filters.png](objects/cepheus-ghost-nebula/wise-4-filters.png) | 700 × 600 | 2.0 MB | [preview](objects/cepheus-ghost-nebula/preview-wise-4-filters.jpg) |
 | [DS-368 · CGCG 436-030](objects/cgcg-436-030/README.md) | [hubble-4-filters.png](objects/cgcg-436-030/hubble-4-filters.png) | 2,948 × 2,948 | 33.0 MB | [preview](objects/cgcg-436-030/preview-hubble-4-filters.jpg) |
 | [DS-447 · Chamaeleon I](objects/chamaeleon-i/README.md) | [spitzer-4-filters.png](objects/chamaeleon-i/spitzer-4-filters.png) | 1,200 × 1,130 | 5.8 MB | [preview](objects/chamaeleon-i/preview-spitzer-4-filters.jpg) |
 | [DS-525 · CL J0152.7−1357](objects/cl-j0152-7-1357/README.md) | [hubble-8-filters.png](objects/cl-j0152-7-1357/hubble-8-filters.png) | 1,990 × 2,352 | 19.9 MB | [preview](objects/cl-j0152-7-1357/preview-hubble-8-filters.jpg) |
 | [DS-422 · CL J1226+3332](objects/cl-j1226-3332/README.md) | [hubble-6-filters.png](objects/cl-j1226-3332/hubble-6-filters.png) | 2,088 × 1,698 | 17.1 MB | [preview](objects/cl-j1226-3332/preview-hubble-6-filters.jpg) |
 | [DS-580 · Clamshell Nebula (Sh2-119)](objects/clamshell-nebula/README.md) | [clamshell-nebula-wise-4-filters.png](https://github.com/allgoody/deep-sky-composites/releases/download/v1.100.0/clamshell-nebula-wise-4-filters.png) | 7,060 × 6,400 | 204.9 MB | [preview](objects/clamshell-nebula/preview-wise-4-filters.jpg) |
+| [DS-472 · Cocoon Nebula](objects/cocoon-nebula/README.md) | [spitzer-4-filters.png](objects/cocoon-nebula/spitzer-4-filters.png) | 1,860 × 1,750 | 15.5 MB | [preview](objects/cocoon-nebula/preview-spitzer-4-filters.jpg) |
 | [Cone Nebula](objects/cone-nebula/README.md) | [eso-vlt-2-filters.png](objects/cone-nebula/eso-vlt-2-filters.png) | 1,639 × 1,682 | 12.2 MB | [preview](objects/cone-nebula/preview-eso-vlt-2-filters.jpg) |
 | [Cosmic Caterpillar](objects/cosmic-caterpillar/README.md) | [hubble-2-filters.png](objects/cosmic-caterpillar/hubble-2-filters.png) | 2,916 × 1,868 | 8.9 MB | [preview](objects/cosmic-caterpillar/preview-hubble-2-filters.jpg) |
 | [Cosmic Cliffs in the Carina Nebula (NGC 3324) — our Webb NIRCam colour composite](objects/cosmic-cliffs/README.md) | [webb-nircam-6-filters.png](objects/cosmic-cliffs/webb-nircam-6-filters.png) | 7,680 × 4,402 | 38.1 MB | [preview](objects/cosmic-cliffs/preview-webb-nircam-6-filters.jpg) |
@@ -250,6 +253,7 @@ Built by the workshop's `tools/publish.py`; do not edit by hand.
 | [DS-473 · Kes 75](objects/kes-75/README.md) | [chandra-5-bands.png](objects/kes-75/chandra-5-bands.png) | 680 × 680 | 1.7 MB | [preview](objects/kes-75/preview-chandra-5-bands.jpg) |
 | [Kohoutek 4-55 — oxygen core and nitrogen shell](objects/kohoutek-4-55/README.md) | [hubble-3-filters.png](objects/kohoutek-4-55/hubble-3-filters.png) | 612 × 702 | 1.5 MB | [preview](objects/kohoutek-4-55/preview-hubble-3-filters.jpg) |
 | [DS-596 · L1152](objects/l1152/README.md) | [spitzer-4-filters.png](objects/l1152/spitzer-4-filters.png) | 352 × 316 | 0.6 MB | [preview](objects/l1152/preview-spitzer-4-filters.jpg) |
+| [DS-483 · L1206](objects/l1206/README.md) | [spitzer-4-filters.png](objects/l1206/spitzer-4-filters.png) | 886 × 588 | 2.4 MB | [preview](objects/l1206/preview-spitzer-4-filters.jpg) |
 | [Lynds Dark Nebula 1221](objects/l1221/README.md) | [spitzer-3-filters.png](objects/l1221/spitzer-3-filters.png) | 316 × 316 | 0.5 MB | [preview](objects/l1221/preview-spitzer-3-filters.jpg) |
 | [DS-426 · L1228](objects/l1228/README.md) | [spitzer-4-filters.png](objects/l1228/spitzer-4-filters.png) | 440 × 350 | 0.7 MB | [preview](objects/l1228/preview-spitzer-4-filters.jpg) |
 | [DS-567 · L1521F](objects/l1521f/README.md) | [spitzer-4-filters.png](objects/l1521f/spitzer-4-filters.png) | 194 × 220 | 0.2 MB | [preview](objects/l1521f/preview-spitzer-4-filters.jpg) |
@@ -258,6 +262,7 @@ Built by the workshop's `tools/publish.py`; do not edit by hand.
 | [DS-578 · L43](objects/l43/README.md) | [spitzer-4-filters.png](objects/l43/spitzer-4-filters.png) | 680 × 380 | 1.2 MB | [preview](objects/l43/preview-spitzer-4-filters.jpg) |
 | [DS-584 · L492](objects/l492/README.md) | [spitzer-4-filters.png](objects/l492/spitzer-4-filters.png) | 394 × 294 | 0.6 MB | [preview](objects/l492/preview-spitzer-4-filters.jpg) |
 | [DS-590 · L723](objects/l723/README.md) | [spitzer-4-filters.png](objects/l723/spitzer-4-filters.png) | 324 × 316 | 0.5 MB | [preview](objects/l723/preview-spitzer-4-filters.jpg) |
+| [DS-465 · L988 East](objects/l988-east/README.md) | [spitzer-4-filters.png](objects/l988-east/spitzer-4-filters.png) | 886 × 635 | 2.7 MB | [preview](objects/l988-east/preview-spitzer-4-filters.jpg) |
 | [Lagoon Nebula (M8) — our Hubble colour composite](objects/lagoon/README.md) | [hubble-4-filters-mosaic.png](objects/lagoon/hubble-4-filters-mosaic.png) | 4,820 × 6,080 | 40.9 MB | [preview](objects/lagoon/preview-hubble-4-filters-mosaic.jpg) |
 | [LEDA 36252](objects/leda-36252/README.md) | [hubble-7-filters.png](objects/leda-36252/hubble-7-filters.png) | 1,260 × 1,048 | 5.2 MB | [preview](objects/leda-36252/preview-hubble-7-filters.jpg) |
 | [LEDA 48062](objects/leda-48062/README.md) | [hubble-2-filters.png](objects/leda-48062/hubble-2-filters.png) | 4,010 × 2,650 | 41.7 MB | [preview](objects/leda-48062/preview-hubble-2-filters.jpg) |
@@ -562,6 +567,7 @@ Built by the workshop's `tools/publish.py`; do not edit by hand.
 | [DS-575 · Sh2-112](objects/sh2-112/README.md) | [wise-4-filters.png](objects/sh2-112/wise-4-filters.png) | 1,240 × 1,260 | 7.2 MB | [preview](objects/sh2-112/preview-wise-4-filters.jpg) |
 | [DS-576 · Sh2-115 (Cygnus)](objects/sh2-115/README.md) | [wise-4-filters.png](objects/sh2-115/wise-4-filters.png) | 2,680 × 2,800 | 33.4 MB | [preview](objects/sh2-115/preview-wise-4-filters.jpg) |
 | [DS-581 · Sh2-124](objects/sh2-124/README.md) | [wise-4-filters.png](objects/sh2-124/wise-4-filters.png) | 3,400 × 3,400 | 53.4 MB | [preview](objects/sh2-124/preview-wise-4-filters.jpg) |
+| [DS-478 · Sh2-140](objects/sh2-140/README.md) | [spitzer-4-filters.png](objects/sh2-140/spitzer-4-filters.png) | 1,350 × 1,160 | 6.9 MB | [preview](objects/sh2-140/preview-spitzer-4-filters.jpg) |
 | [DS-586 · Sh2-173](objects/sh2-173/README.md) | [wise-4-filters.png](objects/sh2-173/wise-4-filters.png) | 1,820 × 1,750 | 14.4 MB | [preview](objects/sh2-173/preview-wise-4-filters.jpg) |
 | [DS-587 · Sh2-228](objects/sh2-228/README.md) | [wise-4-filters.png](objects/sh2-228/wise-4-filters.png) | 1,220 × 1,170 | 6.2 MB | [preview](objects/sh2-228/preview-wise-4-filters.jpg) |
 | [DS-588 · Sh2-232](objects/sh2-232/README.md) | [wise-4-filters.png](objects/sh2-232/wise-4-filters.png) | 1,850 × 1,550 | 12.9 MB | [preview](objects/sh2-232/preview-wise-4-filters.jpg) |
