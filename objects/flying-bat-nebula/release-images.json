@@ -1,0 +1,22 @@
+[
+  {
+    "role": "Master",
+    "name": "flying-bat-nebula-wise-4-filters.png",
+    "width": 5770,
+    "height": 5460,
+    "source": "wise/out/wise-4-filters.png",
+    "sha256": "6ff543c6f6d96997618f86d23c79da56bc84a02c0901cada6dc29554499cf924",
+    "bytes": 136237128,
+    "url": "https://github.com/allgoody/deep-sky-composites/releases/download/v1.99.0/flying-bat-nebula-wise-4-filters.png"
+  },
+  {
+    "role": "Measured-only control",
+    "name": "flying-bat-nebula-wise-measured-only.png",
+    "width": 5770,
+    "height": 5460,
+    "source": "wise/out/measured-only.png",
+    "sha256": "f37a027a1d2eed645a2a9b68ea41963ce49052fe24abc981e30c4b1496b31b9f",
+    "bytes": 129515040,
+    "url": "https://github.com/allgoody/deep-sky-composites/releases/download/v1.99.0/flying-bat-nebula-wise-measured-only.png"
+  }
+]

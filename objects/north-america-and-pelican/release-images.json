@@ -1,0 +1,22 @@
+[
+  {
+    "role": "Master",
+    "name": "north-america-and-pelican-wise-4-filters.png",
+    "width": 9200,
+    "height": 6800,
+    "source": "wise/out/wise-4-filters.png",
+    "sha256": "8b0a8cf8b9fa7717b62b0f7c5a9e40ed022d6c88ea04656b6089437e21f3791e",
+    "bytes": 289551483,
+    "url": "https://github.com/allgoody/deep-sky-composites/releases/download/v1.99.0/north-america-and-pelican-wise-4-filters.png"
+  },
+  {
+    "role": "Measured-only control",
+    "name": "north-america-and-pelican-wise-measured-only.png",
+    "width": 9200,
+    "height": 6800,
+    "source": "wise/out/measured-only.png",
+    "sha256": "851ac5f0e87a1d31d0e7f320cac37fedc3712aa4739658b8e9c40c64f71a361f",
+    "bytes": 280755466,
+    "url": "https://github.com/allgoody/deep-sky-composites/releases/download/v1.99.0/north-america-and-pelican-wise-measured-only.png"
+  }
+]
