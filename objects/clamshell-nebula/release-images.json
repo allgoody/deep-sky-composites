@@ -1,0 +1,22 @@
+[
+  {
+    "role": "Master",
+    "name": "clamshell-nebula-wise-4-filters.png",
+    "width": 7060,
+    "height": 6400,
+    "source": "wise/out/wise-4-filters.png",
+    "sha256": "b1a2740c6b7c4f89c754582fae265ae8827243f31ca601cb68b6f6ec9552b1ee",
+    "bytes": 204942037,
+    "url": "https://github.com/allgoody/deep-sky-composites/releases/download/v1.100.0/clamshell-nebula-wise-4-filters.png"
+  },
+  {
+    "role": "Measured-only control",
+    "name": "clamshell-nebula-wise-measured-only.png",
+    "width": 7060,
+    "height": 6400,
+    "source": "wise/out/measured-only.png",
+    "sha256": "fc422b46f0f9b2d3743f32aa2cb5855362c5957dbef71c20a6d58a5b1ef7d196",
+    "bytes": 196054280,
+    "url": "https://github.com/allgoody/deep-sky-composites/releases/download/v1.100.0/clamshell-nebula-wise-measured-only.png"
+  }
+]

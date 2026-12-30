@@ -1,0 +1,22 @@
+[
+  {
+    "role": "Master",
+    "name": "sh2-54-wise-4-filters.png",
+    "width": 6180,
+    "height": 5800,
+    "source": "wise/out/wise-4-filters.png",
+    "sha256": "4ca63837c9a8a32cb70e93e8034f86e57aeba7805664f2a6cd96a7085f9caa1f",
+    "bytes": 157362961,
+    "url": "https://github.com/allgoody/deep-sky-composites/releases/download/v1.100.0/sh2-54-wise-4-filters.png"
+  },
+  {
+    "role": "Measured-only control",
+    "name": "sh2-54-wise-measured-only.png",
+    "width": 6180,
+    "height": 5800,
+    "source": "wise/out/measured-only.png",
+    "sha256": "34499a2bf5ce89eca628be30e57b17ad51fbd95f7825a520c4d7cde658499700",
+    "bytes": 141126577,
+    "url": "https://github.com/allgoody/deep-sky-composites/releases/download/v1.100.0/sh2-54-wise-measured-only.png"
+  }
+]
