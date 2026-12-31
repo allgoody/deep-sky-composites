@@ -1,8 +1,12 @@
 # Deep-sky colour composites
 
-Colour images of nebulae and other deep-sky objects, built from public observations by Hubble, Webb, WISE, Euclid, Chandra and the INAF VST at ESO Paranal. Each image comes with the data it was made from, the colour given to each filter, and its known defects.
+Colour composites of deep-sky fields, planetary moons and other astronomical targets, made from public observations. The [catalogue](catalogue.md) links to the images, previews and processing notes. For a full-resolution download, check the release links in the object’s README. Some catalogue links open smaller copies.
 
-The list of images is in [catalogue.md](catalogue.md). Each object has its own folder in `objects/`.
+## The 600-target programme
+
+The [final release](https://github.com/allgoody/deep-sky-composites/releases/tag/v1.116.0) completed all 600 planned targets. They account for 605 catalogue images because five targets each have two views. The [catalogue at that release](https://github.com/allgoody/deep-sky-composites/blob/v1.116.0/catalogue.md) contains 705 images across 694 folders, including work outside the programme. Supporting views and controls are separate from those totals.
+
+The final six pair the [Perseus 4B](objects/perseus-4b/README.md) and [Perseus 5](objects/perseus-5/README.md) infrared fields with four moons. Galileo recorded [Ganymede](objects/ganymede/README.md) and [Callisto](objects/callisto/README.md). Cassini recorded [Iapetus](objects/iapetus/README.md) and [Enceladus](objects/enceladus/README.md). The release includes six supporting images and seven measured controls. The Iapetus close-up and full disk use observations from different encounters.
 
 The [M63 artistic supplements](objects/m63/README.md#ai-generated-artwork-and-flyby) include an AI-generated wide view and a simulated 4K flight. The catalogue and the processing method below cover the observational composites only.
 
@@ -14,26 +18,24 @@ The [M63 artistic supplements](objects/m63/README.md#ai-generated-artwork-and-fl
 
 ## How the images are made
 
-Optical and infrared cameras record brightness through one filter at a time. For Chandra, we sort individual X-ray detections into energy bands. A colour image is made by combining several of those exposures.
+Optical and infrared cameras record brightness through one filter at a time. For Chandra, we sort individual X-ray detections into energy bands. Some images also combine radio maps, survey imagery or measurements from more than one telescope. Each object’s notes describe the sources and known limitations.
 
-- **One display colour per filter, in wavelength order:** the shortest wavelength is shown bluest, the longest reddest. A narrow filter records the light of one gas (for example oxygen at 501 nm), so each colour in the picture stands for something real. Each object's README says which.
-- **All colour comes from the exposures.** Nothing is painted. No colour is invented for a single grey image, and no AI colourisation or AI upscaling is used. No detail is added.
-- **Cleaning removes only the instrument:** cosmic-ray hits, detector gaps, seams and banding, saturated star cores, the telescope's glow around bright stars. Nothing in the sky is removed.
-- **Each image was compared with the observatory's own published picture of the same data,** at full size. Where ours differs or has defects, the README says so.
+- **Colour and detail.** Shorter wavelengths usually appear bluer and longer ones redder. Some images use band ratios or a clear-filter exposure to bring out surface features. These are display choices. The observational images use measured data without AI upscaling or AI colourisation.
+- **Coverage.** A detector gap, saturated core or missing colour band can affect the result. The notes describe relevant corrections, remaining gaps and any use of other exposures. Where provided, masks and controls help distinguish measured coverage from the final rendering.
+- **Comparisons.** References include observatory releases, matched survey views and individual measured bands. The field, date and wavelength coverage can differ. The comparison images do not supply pixels to the composites.
 
-The processing scripts were written with Claude, an AI model by Anthropic, and every image was checked against the observatory’s published picture.
-
-Colours in these images are a choice, as they are in the observatories' press images: another palette would be just as valid, as long as each filter keeps one colour.
+Earlier processing scripts were written with Claude. Later releases also used OpenAI Codex to assist with processing and checks. The notes and credits accompany each image.
 
 ## What is in an object's folder
 
 | File | What it is |
 |---|---|
-| `README.md` | telescope, instrument, programme number and lead scientist, observation date, the filters and the colour given to each, how it was made, the published image it was compared with, known defects |
-| `<telescope>-<what>.png` | the full-resolution image |
-| `preview-<...>.jpg` | a small version for browsing |
+| `README.md` | data sources, processing notes, limitations and release links |
+| PNG files | finished images or smaller versions with separately linked native files |
+| `preview-*.jpg` | browsing copies |
+| `auxiliary/` | additional views, where available |
 
-Large files are not kept in git. They are attached to this repository’s releases and listed in each object’s README: the filter layers of each image (one grey picture per filter, with the colours and steps to rebuild the image from them), and the full-size version of any image over 100 MB.
+[Releases](https://github.com/allgoody/deep-sky-composites/releases) hold larger files and supporting packages. Depending on the object, these can include grayscale layers, masks, controls, source checksums and image dimensions. Display layers may have been stretched, normalized or resampled. For quantitative work, consult the original archive products.
 
 ## Credit and licence
 
