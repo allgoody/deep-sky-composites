@@ -1,0 +1,17 @@
+# D001 · NGC 1512
+
+[Full image · 1820 × 1120](webb-5-filters.png) · [Detail · 840 × 840](auxiliary/detail.png)
+
+[Download layers, masks, support images, control and source records](https://github.com/allgoody/deep-sky-composites/releases/download/v1.118.0/ngc-1512-webb-layers.zip)
+
+The barred spiral galaxy’s inner oval and nuclear star-forming ring. The **1820 × 1120 px** primary covers approximately 202 × 124 arcsec at the MIRI sampling of 0.111 arcsec per pixel. The full optical galaxy extends beyond this field. The independent **840 × 840 px** near-infrared centre spans 26.0 × 26.0 arcsec at 0.031 arcsec per pixel, centred on master position (910, 605) in the same orientation. The significantly finer sampling comes from the F200W science mosaic.
+
+NASA/ESA/CSA James Webb Space Telescope, PHANGS program 2107, PI Janice Lee, via STScI/MAST. MIRI observation 006 in F770W, F1130W and F2100W and NIRCam observation 024 in F200W and F335M. [ESA/Webb weic2403i](https://esawebb.org/images/weic2403i/) courtesy NASA, ESA, CSA, STScI, J. Lee (STScI), T. Williams (Oxford) and the PHANGS Team. The matched panel uses a centred portion of the press image. A feature match from F770W to the published view provided 507 inliers for orientation and framing.
+
+1. Reproject the five intensity arrays once from their respective FITS sky coordinates onto a rotated F770W grid. Retain finite samples with positive WHT and normalize the interpolated signals to their valid support. Smooth the finer NIRCam samples before reducing them to the MIRI scale. Subpixel corrections in `shift_xy` account for residual offsets measured from isolated bright sources. Residual median offsets versus F335M were below 0.04 MIRI pixels along either axis, using 87–151 nearest bright matches in each other band. The source-detection result measures relative alignment only.
+2. Model the changing MIRI background using low-order planes selected from faint parts of each field. Combine the two shorter MIRI bands to show warm dust. Use the 21 µm map to reveal compact hot knots. Mix F200W with F335M to separate cooler blue stellar light from the warm filaments. The colour balance, continuum suppression and asinh curves are artistic choices. The MIRI-only control assigns F2100W, F1130W and F770W to red, green and blue.
+3. For the nuclear detail, return directly to the unsmoothed NIRCam exposures and resample each on the higher-resolution grid. The warm component emphasizes F335M after subtracting a fraction of smoothed F200W. Blue follows F200W. Mild local contrast helps resolve dust and star clusters around the nucleus. The separate `detail-F200W` and `detail-F335M` planes and support masks use this same field. F335M has coarser native sampling than F200W. The displayed colours cannot be interpreted as physical dust temperatures or as a pure emission-line measurement.
+
+The display limits extra green, boosts the warmest knots and uses the measured near-infrared structure for local contrast and highlight compression. No pixel reaches the 16-bit ceiling in any master or detail channel. All five main layers and both detailed layers have support throughout. Faint MIRI striping, residual grain and diffraction around stars can remain.
+
+Independent RGB16 processing by Mind Margins. Reference images were used for visual comparison and framing only. The ZIP includes display-layer metadata, input URLs and checksums. Consult the original archive observations for quantitative use.
