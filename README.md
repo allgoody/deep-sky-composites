@@ -4,7 +4,7 @@ Colour composites of deep-sky fields, planetary moons and other astronomical tar
 
 ## The 600-target programme
 
-The [final release](https://github.com/allgoody/deep-sky-composites/releases/tag/v1.116.0) completed all 600 planned targets. They account for 605 catalogue images because five targets each have two views. The [catalogue at that release](https://github.com/allgoody/deep-sky-composites/blob/v1.116.0/catalogue.md) contains 705 images across 694 folders, including work outside the programme. Supporting views and controls are separate from those totals.
+The 600-target programme was completed with release v1.116.0. Four composites have since been withdrawn pending a review of source permissions. Use the [current catalogue](catalogue.md) for available images. Supporting views and controls are listed separately in the object notes.
 
 The final six pair the [Perseus 4B](objects/perseus-4b/README.md) and [Perseus 5](objects/perseus-5/README.md) infrared fields with four moons. Galileo recorded [Ganymede](objects/ganymede/README.md) and [Callisto](objects/callisto/README.md). Cassini recorded [Iapetus](objects/iapetus/README.md) and [Enceladus](objects/enceladus/README.md). The release includes six supporting images and seven measured controls. The Iapetus close-up and full disk use observations from different encounters.
 

@@ -170,12 +170,10 @@ Built by the workshop's `tools/publish.py`; do not edit by hand.
 | [DS-515 · G1.9+0.3](objects/g1-9-0-3/README.md) | [chandra-3-bands.png](objects/g1-9-0-3/chandra-3-bands.png) | 490 × 490 | 0.9 MB | [preview](objects/g1-9-0-3/preview-chandra-3-bands.jpg) |
 | [DS-509 · G11.2-0.3](objects/g11-2-0-3/README.md) | [chandra-multi.png](objects/g11-2-0-3/chandra-multi.png) | 728 × 728 | 2.0 MB | [preview](objects/g11-2-0-3/preview-chandra-multi.jpg) |
 | [DS-480 · G21.5−0.9](objects/g21-5-0-9/README.md) | [chandra-3-bands.png](objects/g21-5-0-9/chandra-3-bands.png) | 720 × 720 | 1.9 MB | [preview](objects/g21-5-0-9/preview-chandra-3-bands.jpg) |
-| [G272.2−3.2](objects/g272-2-3-2/README.md) | [chandra-multi.png](objects/g272-2-3-2/chandra-multi.png) | 2,600 × 2,530 | 29.4 MB | [preview](objects/g272-2-3-2/preview-chandra-multi.jpg) |
 | [DS-462 · G292.0+1.8](objects/g292-0-1-8/README.md) | [chandra-5-bands.png](objects/g292-0-1-8/chandra-5-bands.png) | 1,312 × 1,312 | 5.6 MB | [preview](objects/g292-0-1-8/preview-chandra-5-bands.jpg) |
 | [DS-516 · G299.2−2.9](objects/g299-2-2-9/README.md) | [chandra-3-bands.png](objects/g299-2-2-9/chandra-3-bands.png) | 2,880 × 2,880 | 27.0 MB | [preview](objects/g299-2-2-9/preview-chandra-3-bands.jpg) |
 | [DS-539 · G306.3−0.9](objects/g306-3-0-9/README.md) | [chandra-multi.png](objects/g306-3-0-9/chandra-multi.png) | 2,000 × 1,200 | 8.6 MB | [preview](objects/g306-3-0-9/preview-chandra-multi.jpg) |
 | [DS-520 · G327.1−1.1](objects/g327-1-1-1/README.md) | [chandra-3-bands.png](objects/g327-1-1-1/chandra-3-bands.png) | 1,800 × 1,800 | 11.5 MB | [preview](objects/g327-1-1-1/preview-chandra-3-bands.jpg) |
-| [DS-498 · G344.7−0.1 · Version 3](objects/g344-7-0-1/README.md) | [chandra-multi.png](objects/g344-7-0-1/chandra-multi.png) | 1,548 × 1,548 | 6.7 MB | [preview](objects/g344-7-0-1/preview-chandra-multi.jpg) |
 | [G347.3−0.5 · Northwest rim](objects/g347-3-0-5/README.md) | [chandra-3-bands.png](objects/g347-3-0-5/chandra-3-bands.png) | 2,000 × 2,000 | 15.8 MB | [preview](objects/g347-3-0-5/preview-chandra-3-bands.jpg) |
 | [DS-540 · G350.1−0.3](objects/g350-1-0-3/README.md) | [chandra-multi.png](objects/g350-1-0-3/chandra-multi.png) | 620 × 526 | 1.5 MB | [preview](objects/g350-1-0-3/preview-chandra-multi.jpg) |
 | [DS-527 · G352.7-0.1](objects/g352-7-0-1/README.md) | [chandra-multi.png](objects/g352-7-0-1/chandra-multi.png) | 1,590 × 1,590 | 6.7 MB | [preview](objects/g352-7-0-1/preview-chandra-multi.jpg) |
@@ -568,7 +566,6 @@ Built by the workshop's `tools/publish.py`; do not edit by hand.
 | [Oph 163131](objects/oph-163131/README.md) | [webb-7-filters.png](objects/oph-163131/webb-7-filters.png) | 888 × 526 | 1.7 MB | [preview](objects/oph-163131/preview-webb-7-filters.jpg) |
 | [Orion Nebula (M42), core — our Hubble colour composite](objects/orion/README.md) | [hubble-acs-5-filters-core.png](objects/orion/hubble-acs-5-filters-core.png) | 7,088 × 7,124 | 47.5 MB | [preview](objects/orion/preview-hubble-acs-5-filters-core.jpg) |
 | [Oyster Nebula (NGC 1501)](objects/oyster/README.md) | [hubble-5-filters.png](objects/oyster/hubble-5-filters.png) | 724 × 724 | 1.9 MB | [preview](objects/oyster/preview-hubble-5-filters.jpg) |
-| [Pa 30 · DS-467 · Version 3](objects/pa-30/README.md) | [chandra-multi.png](objects/pa-30/chandra-multi.png) | 3,150 × 2,800 | 27.9 MB | [preview](objects/pa-30/preview-chandra-multi.jpg) |
 | [DS-321 · Pacman Nebula · NGC 281](objects/pacman-nebula/README.md) | [hubble-4-filters.png](objects/pacman-nebula/hubble-4-filters.png) | 2,873 × 3,845 | 51.6 MB | [preview](objects/pacman-nebula/preview-hubble-4-filters.jpg) |
 | [Palomar 12](objects/palomar-12/README.md) | [hubble-2-filters.png](objects/palomar-12/hubble-2-filters.png) | 3,730 × 4,026 | 62.7 MB | [preview](objects/palomar-12/preview-hubble-2-filters.jpg) |
 | [Pencil Nebula (NGC 2736) in the Vela supernova remnant](objects/pencil-nebula/README.md) | [hubble-5-filters.png](objects/pencil-nebula/hubble-5-filters.png) | 3,840 × 3,800 | 14.0 MB | [preview](objects/pencil-nebula/preview-hubble-5-filters.jpg) |
@@ -665,7 +662,6 @@ Built by the workshop's `tools/publish.py`; do not edit by hand.
 | [Stephan's Quintet (Hickson Compact Group 92)](objects/stephans-quintet/README.md) | [webb-8-filters.png](objects/stephans-quintet/webb-8-filters.png) | 7,680 × 7,360 | 55.0 MB | [preview](objects/stephans-quintet/preview-webb-8-filters.jpg) |
 | [Sun · 29 May 2018](objects/sun/README.md) | [aia-global.png](objects/sun/aia-global.png) | 4,096 × 4,096 | 73.6 MB | [preview](objects/sun/preview-aia-global.jpg) |
 | [Sunburst Arc](objects/sunburst-arc/README.md) | [hubble-4-filters.png](objects/sunburst-arc/hubble-4-filters.png) | 2,600 × 2,420 | 16.3 MB | [preview](objects/sunburst-arc/preview-hubble-4-filters.jpg) |
-| [DS-545 · SXP 1062 and NGC 602 · v3](objects/sxp-1062-remnant/README.md) | [chandra-multi.png](objects/sxp-1062-remnant/chandra-multi.png) | 1,660 × 1,340 | 10.1 MB | [preview](objects/sxp-1062-remnant/preview-chandra-multi.jpg) |
 | [T Pyxidis · DS-215](objects/t-pyxidis/README.md) | [hubble-3-filters.png](objects/t-pyxidis/hubble-3-filters.png) | 368 × 368 | 0.4 MB | [preview](objects/t-pyxidis/preview-hubble-3-filters.jpg) |
 | [Tadpole Galaxy (UGC 10214) - Hubble ACS/WFC](objects/tadpole/README.md) | [hubble-3-filters.png](objects/tadpole/hubble-3-filters.png) | 3,630 × 4,480 | 9.1 MB | [preview](objects/tadpole/preview-hubble-3-filters.jpg) |
 | [DS-538 · Tadpoles Nebula](objects/tadpoles-nebula/README.md) | [wise-4-filters.png](objects/tadpoles-nebula/wise-4-filters.png) | 2,420 × 2,180 | 21.8 MB | [preview](objects/tadpoles-nebula/preview-wise-4-filters.jpg) |
