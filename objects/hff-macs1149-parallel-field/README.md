@@ -42,3 +42,11 @@ Restore the seven DRZ mosaics and seven WHT files, inputs-sha256.json, prefetch-
 
     python.exe -I tools/combine_week4_494_499_554.py 494 --render --export
     python.exe -I tools/combine_week4_494_499_554.py 494 --render --context --export
+
+## Licence of this image
+
+This image uses [Frontier Fields](https://archive.stsci.edu/prepds/frontier/) mosaics, a community high-level science product. MAST licenses these products [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) under its [data use policy](https://archive.stsci.edu/publishing/data-use). Our [CC0 dedication](../../LICENSE.md) covers only our own processing. Commercial use is allowed only if the credit stays with the image.
+
+Keep this credit, the licence link and a note of what you changed:
+
+> NASA/ESA Hubble Space Telescope; HST Frontier Fields team, PI J. Lotz; MAST/STScI, CC BY 4.0. Processing: Mind Margins.

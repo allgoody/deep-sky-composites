@@ -37,3 +37,11 @@ Restore the originals and ledgers in `hubble/src-images`, including the ACS maps
     python.exe -I tools/combine_week4_489_495.py 489 3 --render --export
 
 Each view includes its own processing record, native layers, control, masks and dimensions manifest.
+
+## Licence of this image
+
+This image uses [RELICS](https://archive.stsci.edu/hlsp/relics) mosaics, a community high-level science product. MAST licenses these products [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) under its [data use policy](https://archive.stsci.edu/publishing/data-use). Our [CC0 dedication](../../LICENSE.md) covers only our own processing. Commercial use is allowed only if the credit stays with the image.
+
+Keep this credit, the licence link and a note of what you changed:
+
+> NASA/ESA Hubble Space Telescope; RELICS team (doi:10.17909/T9SP45); MAST/STScI, CC BY 4.0. Processing: Mind Margins.

@@ -49,3 +49,11 @@ Run the workshop environment's Python with `tools/combine_ngc40.py` from the com
 Optical data from the Pan-STARRS1 Surveys and public science archive, University of Hawaiʻi Institute for Astronomy, STScI and [participating institutions and funding partners](https://outerspace.stsci.edu/pages/viewpage.action?pageId=392364144). See [Chambers et al., The Pan-STARRS1 Surveys](https://arxiv.org/abs/1612.05560). Additional optical data from NASA/ESA Hubble via MAST. X-ray data from NASA/CXC. Processing by Mind Margins.
 
 Reference credit — X-ray, NASA/CXC/RIT/J. Kastner & R. Montez. Optical, NSF/AURA/NOAO/WIYN.
+
+## Licence of this image
+
+**The terms of one source are not stated.** No licence was found for the Pan-STARRS1 data. STScI asks for the [survey acknowledgement](https://archive.stsci.edu/publishing/mission-acknowledgements). Our [CC0 dedication](../../LICENSE.md) covers only our own processing. It does not settle the terms of that source, so check with the provider before commercial use.
+
+Keep this credit:
+
+> Pan-STARRS1 Surveys, from MAST/STScI; NASA/ESA Hubble Space Telescope, from MAST/STScI; NASA/CXC. Processing: Mind Margins.

@@ -29,3 +29,11 @@ Restore the archived inputs with checksum ledgers in `objects/g299-2-2-9/chandra
     python.exe -I tools/combine_week4_515_516_520.py 516 --prepare --force --export
 
 The dimensions manifest records all 16 images. Checks cover SHA-256, native size, mask counts, RGB16 readback and zero fully clipped samples.
+
+## Licence of this image
+
+The 2MASS data in this image came through CDS HiPS copies marked [ODbL 1.0](https://opendatacommons.org/licenses/odbl/1-0/), which asks for a notice naming the source and licence. Our [CC0 dedication](../../LICENSE.md) covers only our own processing. Commercial use is allowed if the notice stays with the image.
+
+Keep this credit:
+
+> NASA/CXC; 2MASS/UMass/IPAC-Caltech/NASA/NSF, HiPS by CDS, ODbL 1.0. Processing: Mind Margins.

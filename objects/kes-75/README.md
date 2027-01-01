@@ -41,3 +41,11 @@ The monochrome layers retain separately scaled display signals. The measured-onl
 Restore the raw files and source ledgers in `chandra/src-images` and the following subdirectories — supplement, supplement-748, ps1 and 2mass. Keep `official.jpg` and its source JSON for comparison. From the workshop root run
 
     python.exe -I tools/combine_week4_462_467_473.py 473 --prepare --force --export
+
+## Licence of this image
+
+**The terms of one source are not stated.** No licence was found for the Pan-STARRS1 data. STScI asks for the [survey acknowledgement](https://archive.stsci.edu/publishing/mission-acknowledgements). The Pan-STARRS1 and 2MASS data came through CDS HiPS copies marked [ODbL 1.0](https://opendatacommons.org/licenses/odbl/1-0/), which asks for a notice naming the source and licence. `auxiliary/chandra-only.png` contains Chandra data only and is not affected. Our [CC0 dedication](../../LICENSE.md) covers only our own processing. It does not settle the terms of that source, so check with the provider before commercial use.
+
+Keep this credit:
+
+> NASA/CXC; PS1 Science Consortium and 2MASS/UMass/IPAC-Caltech/NASA/NSF, HiPS by CDS, ODbL 1.0. Processing: Mind Margins.

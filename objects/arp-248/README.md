@@ -57,3 +57,11 @@ Data: NASA/ESA Hubble, programme 15446 (PI Julianne Dalcanton), from MAST/STScI.
 We acknowledge the [Pan-STARRS1 survey and public archive contributors listed by MAST](https://archive.stsci.edu/publishing/mission-acknowledgements), including the University of Hawaiʻi Institute for Astronomy, Pan-STARRS Project Office, Max Planck Society and its Heidelberg and Garching institutes, Johns Hopkins, Durham, Edinburgh, Queen’s University Belfast, Harvard-Smithsonian CfA, Las Cumbres Observatory, National Central University of Taiwan, STScI, NASA Planetary Science Division (NNX08AR22G), NSF (AST-1238877), University of Maryland, ELTE, Los Alamos National Laboratory and the Gordon and Betty Moore Foundation.
 
 Survey and processing references: [Chambers et al. 2016](https://arxiv.org/abs/1612.05560) and [Waters et al. 2016](https://arxiv.org/abs/1612.05245). [MAST data-use guidance](https://archive.stsci.edu/publishing/data-use) applies to the source observations. Our CC0 dedication covers our processing only.
+
+## Licence of this image
+
+**The terms of one source are not stated.** No licence was found for the Pan-STARRS1 data. STScI asks for the [survey acknowledgement](https://archive.stsci.edu/publishing/mission-acknowledgements). Our [CC0 dedication](../../LICENSE.md) covers only our own processing. It does not settle the terms of that source, so check with the provider before commercial use.
+
+Keep this credit:
+
+> Pan-STARRS1 Surveys, from MAST/STScI; NASA/ESA Hubble Space Telescope, from MAST/STScI. Processing: Mind Margins.

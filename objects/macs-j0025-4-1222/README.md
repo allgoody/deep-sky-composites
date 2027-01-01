@@ -45,3 +45,11 @@ Restore the products, any supplement subfolder and original SHA-256 manifests in
 ```powershell
 python -I tools/combine_week4_481_488_500.py 500 --prep --render --export
 ```
+
+## Licence of this image
+
+This image uses [RELICS](https://archive.stsci.edu/hlsp/relics) mosaics, a community high-level science product. MAST licenses these products [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) under its [data use policy](https://archive.stsci.edu/publishing/data-use). Our [CC0 dedication](../../LICENSE.md) covers only our own processing. Commercial use is allowed only if the credit stays with the image.
+
+Keep this credit, the licence link and a note of what you changed:
+
+> NASA/ESA Hubble Space Telescope; RELICS team (doi:10.17909/T9SP45); MAST/STScI, CC BY 4.0. Processing: Mind Margins.

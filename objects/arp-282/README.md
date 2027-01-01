@@ -60,3 +60,11 @@ See [MAST data use](https://archive.stsci.edu/publishing/data-use) and [full mis
 We acknowledge the PS1 survey and archive partners, including Hawaiʻi's Institute for Astronomy, the Pan-STARRS Project Office, the Max Planck Society and its astronomy and extraterrestrial physics institutes, Johns Hopkins, Durham, Edinburgh, Queen's University Belfast, Harvard-Smithsonian CfA, Las Cumbres Observatory, Taiwan's National Central University, STScI, Maryland, ELTE, Los Alamos National Laboratory and the Gordon and Betty Moore Foundation. NASA's Planetary Science Division supported PS1 under NNX08AR22G and NSF under AST-1238877.
 
 Comparison image only — ESA/Hubble & NASA, J. Dalcanton, Dark Energy Survey, DOE, FNAL/DECam, CTIO/NOIRLab/NSF/AURA, SDSS. Acknowledgement: J. Schmidt. [ESA/Hubble image terms](https://esahubble.org/copyright/).
+
+## Licence of this image
+
+**The terms of one source are not stated.** No licence was found for the Pan-STARRS1 data. STScI asks for the [survey acknowledgement](https://archive.stsci.edu/publishing/mission-acknowledgements). Our [CC0 dedication](../../LICENSE.md) covers only our own processing. It does not settle the terms of that source, so check with the provider before commercial use.
+
+Keep this credit:
+
+> Pan-STARRS1 Surveys, from MAST/STScI; NASA/ESA Hubble Space Telescope, from MAST/STScI. Processing: Mind Margins.

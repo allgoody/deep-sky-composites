@@ -42,3 +42,11 @@ With the verified inputs in the lab, run the following using the workshop enviro
 & ..\.venv-composites\Scripts\python.exe -I tools/combine_week2_246_252.py 246 --align
 & ..\.venv-composites\Scripts\python.exe -I tools/combine_week2_246_252.py 246 --export
 ```
+
+## Licence of this image
+
+This image uses [CLASH](https://archive.stsci.edu/prepds/clash/) mosaics, a community high-level science product. MAST licenses these products [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) under its [data use policy](https://archive.stsci.edu/publishing/data-use). Our [CC0 dedication](../../LICENSE.md) covers only our own processing. Commercial use is allowed only if the credit stays with the image.
+
+Keep this credit, the licence link and a note of what you changed:
+
+> NASA/ESA Hubble Space Telescope; CLASH team, PI M. Postman; MAST/STScI, CC BY 4.0. Processing: Mind Margins.

@@ -113,4 +113,4 @@ Mind Margins combined and cropped the images. Full programme credits appear in t
 
 The [Horsehead](https://archive.stsci.edu/prepds/heritage/horsehead/) (Mack et al. 2013) and [M51](https://archive.stsci.edu/prepds/m51/) (S. Beckwith and the Hubble Heritage Team) mosaics from STScI/AURA via MAST are used under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The poster includes the colour composites made from these mosaics, cropped to squares.
 
-Data from ESA/Euclid/Euclid Consortium/NASA/ERO2024 (doi:10.57780/esa-qmocze3). Arp 248 and Arp 282 include Pan-STARRS1 colour data.
+Data from ESA/Euclid/Euclid Consortium/NASA/ERO2024 (doi:10.57780/esa-qmocze3). Commercial use of the poster is not confirmed, because ESA's pages disagree about the Euclid data. See [LICENSE.md](../LICENSE.md). Arp 248 and Arp 282 include Pan-STARRS1 colour data.

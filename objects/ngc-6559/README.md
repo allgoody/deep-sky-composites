@@ -42,3 +42,11 @@ Restore the products and SHA-256 manifests to `vst/src-images/`, preserving the 
 ```powershell
 python -I tools/combine_week3_312_329_330.py 330 --prep --render --export
 ```
+
+## Licence of this image
+
+The ESO data in this image are © ESO and licensed [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) under the [ESO data access policy](https://archive.eso.org/cms/eso-data-access-policy.html). Our [CC0 dedication](../../LICENSE.md) covers only our own processing. Commercial use is allowed only if the credit stays with the image.
+
+Keep this credit, the licence link and a note of what you changed:
+
+> Based on observations collected at the European Southern Observatory under ESO programme(s) 177.D-3023. Based on data obtained from the ESO Science Archive Facility with DOI(s): https://doi.org/10.18727/archive/65. © ESO, CC BY 4.0. Processing: Mind Margins.

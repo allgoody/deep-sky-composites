@@ -40,3 +40,11 @@ NASA/ESA HST, ACS/WFC, WFC3/IR and the RELICS team. Data from the Mikulski Archi
 Restore the 8 science mosaics, inputs-sha256.json, prefetch-provenance.json, official.jpg and upper-reference.json under hubble/src-images. The comparison file official.jpg was converted from the linked PNG via OpenCV at JPEG quality 98. Restore the corresponding 8 weight maps, inputs-sha256.json and provenance.json under hubble/src-images/supplement. With the workshop environment active, run from its root
 
     python.exe -I tools/combine_week4_517_525_530.py 525 --render --export
+
+## Licence of this image
+
+This image uses [RELICS](https://archive.stsci.edu/hlsp/relics) mosaics, a community high-level science product. MAST licenses these products [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) under its [data use policy](https://archive.stsci.edu/publishing/data-use). Our [CC0 dedication](../../LICENSE.md) covers only our own processing. Commercial use is allowed only if the credit stays with the image.
+
+Keep this credit, the licence link and a note of what you changed:
+
+> NASA/ESA Hubble Space Telescope; RELICS team (doi:10.17909/T9SP45); MAST/STScI, CC BY 4.0. Processing: Mind Margins.

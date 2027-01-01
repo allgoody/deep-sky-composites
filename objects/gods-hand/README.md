@@ -35,3 +35,11 @@ Restore the two broad-band stacks and their input manifest to `decam/src-images`
     python.exe -I tools/combine_week4_547.py 547 --prepare --export
 
 The processing record lists the source checksums, crop offsets and output grid. The dimensions CSV records all exported image sizes.
+
+## Licence of this image
+
+**The terms of one source are not stated.** This image uses Dark Energy Camera data from the [NOIRLab Astro Data Archive](https://astroarchive.noirlab.edu/about/), which asks for acknowledgement and names no data licence. The CC BY 4.0 licence on noirlab.edu covers its published images. Our [CC0 dedication](../../LICENSE.md) covers only our own processing. It does not settle the terms of that source, so check with the provider before commercial use.
+
+Keep this credit:
+
+> CTIO/NOIRLab/NSF/AURA, Dark Energy Camera, programme 2023A-249014. Processing: Mind Margins.

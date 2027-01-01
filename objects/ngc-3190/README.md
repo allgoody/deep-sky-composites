@@ -11,3 +11,11 @@ The SINGS projected mosaics use the shared tangent point and scale with individu
 [ESO eso0617a](https://www.eso.org/public/images/eso0617a/) by ESO and Henri Boffin shows archival VLT/FORS1 observations from 26 March 2003. The comparison uses an approximate affine match from 13 feature correspondences. The field includes a transient at a different epoch. Credit the [Legacy Surveys collaboration](https://www.legacysurvey.org/acknowledgment/) including DECaLS and the DECam teams, and the Spitzer SINGS team.
 
 Independent RGB16 processing by Mind Margins. Reference images were used for visual comparison and framing only. The ZIP includes display-layer metadata, input URLs and checksums. Consult the original archive observations for quantitative use.
+
+## Licence of this image
+
+This image contains data from the Legacy Surveys viewer, licensed [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) under the [Legacy Surveys terms](https://www.legacysurvey.org/acknowledgment/). The viewer credit must stay visible and unaltered. Our [CC0 dedication](../../LICENSE.md) covers only our own processing. Commercial use is allowed only if the credit stays with the image.
+
+Keep this credit, the licence link and a note of what you changed:
+
+> Legacy Surveys / D. Lang (Perimeter Institute) (CC BY 4.0); NASA/JPL-Caltech/Spitzer/SINGS. Processing: Mind Margins.

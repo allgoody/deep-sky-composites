@@ -4,9 +4,9 @@ Colour composites of deep-sky fields, planetary moons and other astronomical tar
 
 ## The 600-target programme
 
-The 600-target programme was completed with release v1.116.0. Four composites have since been withdrawn pending a review of source permissions. Use the [current catalogue](catalogue.md) for available images. Supporting views and controls are listed separately in the object notes.
+The 600-target programme was completed with release v1.116.0. Nine composites have since been withdrawn because of the terms of their source data or pending a review of them. Six more objects keep only their Chandra X-ray view. Use the [current catalogue](catalogue.md) for available images. Supporting views and controls are listed separately in the object notes.
 
-The final six pair the [Perseus 4B](objects/perseus-4b/README.md) and [Perseus 5](objects/perseus-5/README.md) infrared fields with four moons. Galileo recorded [Ganymede](objects/ganymede/README.md) and [Callisto](objects/callisto/README.md). Cassini recorded [Iapetus](objects/iapetus/README.md) and [Enceladus](objects/enceladus/README.md). The release includes six supporting images and seven measured controls. The Iapetus close-up and full disk use observations from different encounters.
+The final six included two Perseus infrared fields, now withdrawn, and four moons. Galileo recorded [Ganymede](objects/ganymede/README.md) and [Callisto](objects/callisto/README.md). Cassini recorded [Iapetus](objects/iapetus/README.md) and [Enceladus](objects/enceladus/README.md). The Iapetus close-up and full disk use observations from different encounters.
 
 The [M63 artistic supplements](objects/m63/README.md#ai-generated-artwork-and-flyby) include an AI-generated wide view and a simulated 4K flight. The catalogue and the processing method below cover the observational composites only.
 
@@ -40,7 +40,8 @@ Earlier processing scripts were written with Claude. Later releases also used Op
 ## Credit and licence
 
 - The credit wording for each archive is in [CREDITS.md](CREDITS.md). The data credit in an object's README must be kept with the image.
-- Our processing is dedicated to the public domain (CC0 1.0): use the images freely, including commercially. For [Arp 251](objects/arp-251/README.md#data-attribution), [Arp 261](objects/arp-261/README.md) and [NGC 7252](objects/ngc-7252/README.md), retain the ESO and INAF VST credits, licence link and description of changes. Details: [LICENSE.md](LICENSE.md).
+- Our processing is dedicated to the public domain (CC0 1.0). The data keep their own terms. Many images can be used freely, including commercially. Others need a credit. Images with Digitized Sky Survey, MeerKAT or Herschel data were withdrawn because those data are not free for commercial use. The terms of the Euclid images and a few others are not settled. Check [LICENSE.md](LICENSE.md) and the object's README before you use an image.
+- For [Arp 251](objects/arp-251/README.md#data-attribution), [Arp 261](objects/arp-261/README.md) and [NGC 7252](objects/ngc-7252/README.md), retain the ESO and INAF VST credits, licence link and description of changes. Details: [LICENSE.md](LICENSE.md).
 - For [Fleming 1](objects/fleming-1/README.md) and the [Cone Nebula](objects/cone-nebula/README.md), retain the ESO headers, programme acknowledgements, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) attribution and descriptions of changes. For [IC 342](objects/ic-342/README.md), [NGC 6744](objects/ngc-6744/README.md) and [the Dorado Group](objects/dorado-group/README.md), keep the Euclid ERO credits and data DOI.
 - Retain the NASA/ESA Hubble and Pan-STARRS1 survey acknowledgements for [Hickson Compact Group 59](objects/hickson-compact-group-59/README.md).
 - Retain the Pan-STARRS1 survey acknowledgements for [NGC 7008](objects/fetus-nebula/README.md) and [NGC 40](objects/bow-tie-nebula/README.md), including the Hubble and NASA/CXC credits for NGC 40. For [H-ATLAS J142935.3-002836](objects/h-atlas-j142935-3-002836/README.md), retain the Hubble and Keck Observatory Archive credits and the programme acknowledgements.

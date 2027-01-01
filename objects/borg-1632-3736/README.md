@@ -35,3 +35,11 @@ Data from the NASA/ESA Hubble Space Telescope, WFC3, BoRG collaboration and the 
 Restore the original drizzle mosaics, prefetch-provenance.json, official.jpg and upper-reference.json under hubble/src-images. Restore the weight maps and inputs-sha256.json under its supplement folder. From the workshop root with its Python environment active run
 
     python.exe -I tools/combine_week4_512_524_535.py 524 --render --export
+
+## Licence of this image
+
+This image uses [BoRG](https://archive.stsci.edu/prepds/borg/) mosaics, a community high-level science product. MAST licenses these products [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) under its [data use policy](https://archive.stsci.edu/publishing/data-use). Our [CC0 dedication](../../LICENSE.md) covers only our own processing. Commercial use is allowed only if the credit stays with the image.
+
+Keep this credit, the licence link and a note of what you changed:
+
+> NASA/ESA Hubble Space Telescope; BoRG team, PI M. Trenti; MAST/STScI, CC BY 4.0. Processing: Mind Margins.

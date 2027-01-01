@@ -29,3 +29,11 @@ Restore the three FITS inputs, 2MASS guides and their ledgers under `vlt/src-ima
     python.exe -I tools/combine_week4_553.py --prepare --export
 
 The processing JSON preserves hashes, registration, guides and mask counts. The dimensions CSV lists all exported sizes.
+
+## Licence of this image
+
+The ESO data in this image are © ESO and licensed [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) under the [ESO data access policy](https://archive.eso.org/cms/eso-data-access-policy.html). The 2MASS data came through a CDS HiPS copy marked [ODbL 1.0](https://opendatacommons.org/licenses/odbl/1-0/), which asks for a notice naming the source and licence. Our [CC0 dedication](../../LICENSE.md) covers only our own processing. Commercial use is allowed only if the credit stays with the image.
+
+Keep this credit, the licence link and a note of what you changed:
+
+> Based on observations collected at the European Southern Observatory under ESO programme(s) 60.A-9470(A). © ESO, CC BY 4.0; 2MASS/UMass/IPAC-Caltech/NASA/NSF, HiPS by CDS, ODbL 1.0. Processing: Mind Margins.

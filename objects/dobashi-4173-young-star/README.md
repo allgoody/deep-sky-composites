@@ -50,3 +50,11 @@ python -I tools/combine_week3_310_328_342.py 342 --export
 [Comparison source potw1434a](https://esahubble.org/images/potw1434a/) • ESA/Hubble & NASA
 
 The reference appears at right in `pair.jpg`. It supplies no image data to the master, layers or control.
+
+## Licence of this image
+
+**The terms of one source are not stated.** No licence was found for the Pan-STARRS1 data. STScI asks for the [survey acknowledgement](https://archive.stsci.edu/publishing/mission-acknowledgements). Our [CC0 dedication](../../LICENSE.md) covers only our own processing. It does not settle the terms of that source, so check with the provider before commercial use.
+
+Keep this credit:
+
+> Pan-STARRS1 Surveys, from MAST/STScI; NASA/ESA Hubble Space Telescope, from MAST/STScI. Processing: Mind Margins.

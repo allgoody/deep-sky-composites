@@ -32,3 +32,10 @@ Rebuild from the workshop root with the five verified inventory inputs present.
 
     ..\.venv-composites\Scripts\python.exe -I tools/combine_week2_144.py --export
 
+## Licence of this image
+
+**The terms of one source are not stated.** No licence was found for the Pan-STARRS1 data. STScI asks for the [survey acknowledgement](https://archive.stsci.edu/publishing/mission-acknowledgements). Our [CC0 dedication](../../LICENSE.md) covers only our own processing. It does not settle the terms of that source, so check with the provider before commercial use.
+
+Keep this credit:
+
+> Pan-STARRS1 Surveys, from MAST/STScI. Processing: Mind Margins.

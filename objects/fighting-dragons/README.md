@@ -38,3 +38,11 @@ SHA-256 of the native RGB image `408852c12b92be73bbe83c4cc0617e6873b878409a8daa4
 ## Reproduction
 
 Restore the three original FITS products, verify their SHA-256 digests and run `tools/combine_week3_378.py --stage --render --export` from the workshop root. The input, registration and level manifests give the source links, pixel mapping and stretch settings. Use the FITS products for quantitative work.
+
+## Licence of this image
+
+The ESO data in this image are © ESO and licensed [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) under the [ESO data access policy](https://archive.eso.org/cms/eso-data-access-policy.html). Our [CC0 dedication](../../LICENSE.md) covers only our own processing. Commercial use is allowed only if the credit stays with the image.
+
+Keep this credit, the licence link and a note of what you changed:
+
+> Based on observations collected at the European Southern Observatory under ESO programme(s) 179.B-2002(K), 179.B-2002(F). Based on data obtained from the ESO Science Archive Facility with DOI(s): https://doi.org/10.18727/archive/67. © ESO, CC BY 4.0. Processing: Mind Margins.

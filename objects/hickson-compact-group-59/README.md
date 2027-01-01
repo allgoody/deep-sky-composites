@@ -28,3 +28,10 @@ Restore the three ACS products and their ledgers to hubble/src-images and the su
 
     ..\.venv-composites\Scripts\python.exe -I tools/combine_week3_353_369_391.py 353 --stage --force --prepare --level --ps1 --render --export
 
+## Licence of this image
+
+**The terms of one source are not stated.** No licence was found for the Pan-STARRS1 data. STScI asks for the [survey acknowledgement](https://archive.stsci.edu/publishing/mission-acknowledgements). Our [CC0 dedication](../../LICENSE.md) covers only our own processing. It does not settle the terms of that source, so check with the provider before commercial use.
+
+Keep this credit:
+
+> Pan-STARRS1 Surveys, from MAST/STScI; NASA/ESA Hubble Space Telescope, from MAST/STScI. Processing: Mind Margins.

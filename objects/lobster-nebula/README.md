@@ -45,3 +45,11 @@ SHA-256 `24bcb87be84110c0da185da4fcf803147a426a2708acc17994c31e43730b6668`
 ## Reproduction
 
 Run `tools/combine_week3_347_354_384.py 384 --stage --prepare --render --export` from the workshop root with the archived science inputs restored. For the optical view run `tools/render_week3_384.py --stage --render --export`. The input manifests identify each archive product and hash. The registration and levels files describe the geometry and stretches. The layers are individually stretched 16-bit display images. Use the original FITS files for photometry.
+
+## Licence of this image
+
+The ESO data in this image are © ESO and licensed [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) under the [ESO data access policy](https://archive.eso.org/cms/eso-data-access-policy.html). Our [CC0 dedication](../../LICENSE.md) covers only our own processing. Commercial use is allowed only if the credit stays with the image.
+
+Keep this credit, the licence link and a note of what you changed:
+
+> Based on observations collected at the European Southern Observatory under ESO programme(s) 177.D-3023, 198.B-2004. Based on data obtained from the ESO Science Archive Facility with DOI(s): https://doi.org/10.18727/archive/65, https://doi.org/10.18727/archive/68. © ESO, CC BY 4.0. Processing: Mind Margins.

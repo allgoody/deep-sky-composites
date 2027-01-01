@@ -29,3 +29,11 @@ Reproduce with `tools/combine_week2_keck251.py --prepare --export` from the work
 ## Acknowledgements
 
 This work used the [Keck Observatory Archive](https://koa.ipac.caltech.edu/applications/KOA/login.html), operated under NASA contract by the W. M. Keck Observatory and the NASA Exoplanet Science Institute. We acknowledge programme PI A. Cooray, the observing team and the cultural significance of Maunakea to Native Hawaiians. Hubble data were retrieved from [MAST](https://mast.stsci.edu/), operated by STScI for NASA and ESA.
+
+## Licence of this image
+
+**The terms of one source are not stated.** This image uses Keck NIRC2 data. The [Keck Observatory Archive](https://koa.ipac.caltech.edu/acknowledge.html) asks for acknowledgement of the archive and the programme PI and names no data licence. Our [CC0 dedication](../../LICENSE.md) covers only our own processing. It does not settle the terms of that source, so check with the provider before commercial use.
+
+Keep this credit:
+
+> Keck Observatory Archive (KOA), programme 2012A_U034N2L, PI A. Cooray; NASA/ESA Hubble Space Telescope, from MAST/STScI, programme 12488, PI M. Negrello. Processing: Mind Margins.

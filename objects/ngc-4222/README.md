@@ -17,3 +17,11 @@ A white measurement mask means valid input. The grayscale layer code divided by 
 Data courtesy [DESI Legacy Imaging Surveys](https://www.legacysurvey.org/acknowledgment/), DR10, including DECaLS and the DECam teams.
 
 Independent RGB16 processing by Mind Margins. Reference images were used for visual comparison and framing only. The ZIP includes display-layer metadata, input URLs and checksums. Consult the original archive observations for quantitative use.
+
+## Licence of this image
+
+This image contains data from the Legacy Surveys viewer, licensed [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) under the [Legacy Surveys terms](https://www.legacysurvey.org/acknowledgment/). The viewer credit must stay visible and unaltered. Our [CC0 dedication](../../LICENSE.md) covers only our own processing. Commercial use is allowed only if the credit stays with the image.
+
+Keep this credit, the licence link and a note of what you changed:
+
+> Legacy Surveys / D. Lang (Perimeter Institute) (CC BY 4.0). Processing: Mind Margins.

@@ -31,3 +31,11 @@ Restore the checksummed FITS inputs to `hubble/src-images` and its `optical` sub
     python.exe -I tools/combine_week4_453_459_464.py 459 --prepare --export
 
 The processing record lists the output grid, crop, inputs, dimensions, mask counts and image checksums.
+
+## Licence of this image
+
+This image contains data from the Legacy Surveys viewer, licensed [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) under the [Legacy Surveys terms](https://www.legacysurvey.org/acknowledgment/). The viewer credit must stay visible and unaltered. Our [CC0 dedication](../../LICENSE.md) covers only our own processing. Commercial use is allowed only if the credit stays with the image.
+
+Keep this credit, the licence link and a note of what you changed:
+
+> Legacy Surveys / D. Lang (Perimeter Institute) (CC BY 4.0); NASA/ESA Hubble Space Telescope, from MAST/STScI. Processing: Mind Margins.

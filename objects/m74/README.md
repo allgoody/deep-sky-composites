@@ -15,3 +15,11 @@ All six Webb bands cover the frame. All nine bands overlap in 97.31% of it. Wher
 ## Credits
 
 NASA/ESA Hubble Space Telescope, programmes 9796, 10402 and 13364, and NASA/ESA/CSA James Webb Space Telescope, programme 2107, PI Janice Lee. Data via MAST/STScI, [PHANGS-HST](https://doi.org/10.17909/t9-r08f-dq31) and [PHANGS-JWST](https://doi.org/10.17909/ew88-jt15). Framing follows [ESA/Webb potm2208b](https://esawebb.org/images/potm2208b/). Independent processing by Mind Margins.
+
+## Licence of this image
+
+This image uses [PHANGS](https://archive.stsci.edu/hlsp/phangs) mosaics, a community high-level science product. MAST licenses these products [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) under its [data use policy](https://archive.stsci.edu/publishing/data-use). Our [CC0 dedication](../../LICENSE.md) covers only our own processing. Commercial use is allowed only if the credit stays with the image.
+
+Keep this credit, the licence link and a note of what you changed:
+
+> NASA/ESA Hubble and NASA/ESA/CSA James Webb Space Telescopes; PHANGS-HST (doi:10.17909/t9-r08f-dq31) and PHANGS-JWST (doi:10.17909/ew88-jt15) teams; MAST/STScI, CC BY 4.0. Processing: Mind Margins.

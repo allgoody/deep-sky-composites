@@ -39,3 +39,11 @@ The projection also uses tools/week4_acis_geometry.py. The independent v3 output
 ## Supporting X-ray views
 
 Version 2 combines both Chandra observations on a north-up grid. The original narrow-band view retains the single pointing at its native roll. Both reductions include their own masks, controls, band layers and instructions in the archive.
+
+## Licence of this image
+
+**The terms of one source are not stated.** `w49b-multiwavelength.png` and the radio layers in the ZIP contain VLA data from the THOR survey through CDS HiPS copies. The copies' records and the [THOR site](https://www2.mpia-hd.mpg.de/thor/Project_status.html) state no licence. The Chandra-only views in `auxiliary/` are not affected. Our [CC0 dedication](../../LICENSE.md) covers only our own processing. It does not settle the terms of that source, so check with the provider before commercial use.
+
+Keep this credit:
+
+> NASA/CXC; NASA/JPL-Caltech/Spitzer/GLIMPSE; THOR survey team, NSF/NRAO VLA, via CDS. Processing: Mind Margins.

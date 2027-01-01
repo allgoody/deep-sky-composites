@@ -27,3 +27,11 @@ Restore the two ESO archive products and their checksum ledger under `vista/src-
     python.exe -I tools/combine_week4_433.py 433 --prepare --export
 
 The processing JSON records checksums, projection, crop and mask counts. The dimensions CSV lists each output. Data from ESO/VISTA and DECaPS2, CTIO Blanco/DECam. Comparison credit ESO. Processing by Mind Margins.
+
+## Licence of this image
+
+The ESO data in this image are © ESO and licensed [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) under the [ESO data access policy](https://archive.eso.org/cms/eso-data-access-policy.html). The DECaPS2 data come from the Legacy Surveys viewer, also CC BY 4.0 under its [own terms](https://www.legacysurvey.org/acknowledgment/). Our [CC0 dedication](../../LICENSE.md) covers only our own processing. Commercial use is allowed only if the credit stays with the image.
+
+Keep this credit, the licence link and a note of what you changed:
+
+> Based on observations collected at the European Southern Observatory under ESO programme(s) 179.A-2010(D). © ESO, CC BY 4.0; Legacy Surveys / D. Lang (Perimeter Institute), CC BY 4.0. Processing: Mind Margins.

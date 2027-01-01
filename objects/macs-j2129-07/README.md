@@ -38,3 +38,11 @@ NASA/ESA HST, ACS/WFC, WFC3/IR and the CLASH team. Data from the Mikulski Archiv
 Restore the six DRZ mosaics, six matching WHT maps, inputs-sha256.json, prefetch-provenance.json, official.jpg, opo1726c.jpg and upper-reference.json under hubble/src-images. With the workshop environment active, run from its root
 
     python.exe -I tools/combine_week4_470_477_482.py 477 --render --export
+
+## Licence of this image
+
+This image uses [CLASH](https://archive.stsci.edu/prepds/clash/) mosaics, a community high-level science product. MAST licenses these products [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) under its [data use policy](https://archive.stsci.edu/publishing/data-use). Our [CC0 dedication](../../LICENSE.md) covers only our own processing. Commercial use is allowed only if the credit stays with the image.
+
+Keep this credit, the licence link and a note of what you changed:
+
+> NASA/ESA Hubble Space Telescope; CLASH team, PI M. Postman; MAST/STScI, CC BY 4.0. Processing: Mind Margins.
