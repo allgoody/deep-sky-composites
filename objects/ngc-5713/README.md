@@ -1,0 +1,25 @@
+# D110 · NGC 5713
+
+[Full image · 1020 × 1020](spitzer-legacy-6-filters.png) · [Infrared structure · 1020 × 1020](auxiliary/detail.png)
+
+[Download layers, masks, support images, control and source records](https://github.com/allgoody/deep-sky-composites/releases/download/v1.136.0/ngc-5713-spitzer-layers.zip)
+
+The 1020 × 1020 master and equally sized Spitzer view share a tangent plane centred on ICRS 220.048035°, -0.289222°, sampled at 0.262″. The master uses two Legacy Surveys DR10 optical bands (g, z) and the four [Spitzer SINGS IRAC](https://irsa.ipac.caltech.edu/data/SPITZER/SINGS/galaxies/ngc5713.html) mosaics. The intermediate optical intensity is a mixture of g and z. The warmer component follows infrared excess. The supporting view uses IRAC only, with shorter wavelengths in blue and longer wavelengths in gold. The control assigns IRAC4, mean IRAC2/3 and IRAC1 to RGB.
+
+The projected SINGS mosaics use the shared tangent point and 0.75″ scale with individual reference pixels. Residual SIP terms were omitted on these projected grids. Only pixels with positive IRAC weight and finite values contribute in those bands. Nonzero finite optical map samples are aligned by sky coordinates. Full measured coverage in every band. The image orientation follows the available joint footprint. The two optical bands and the infrared survey show residual offsets of about one optical reference pixel on matched stars. Gentle low-frequency infrared contrast reveals the faint envelope.
+
+The display uses asinh stretches and local contrast. The isolate mask marks pixels where single-filter positive optical residuals were reduced. In irac-star a feathered blend uses measured g and infrared light to reduce optical saturation artifacts around stars flagged by extreme negative values. The measured layers retain the original registered signals.
+
+The reference shows the SINGS archival optical rendering. The mapping fits 75 compact-source correspondences to IRAC1 on a wider field with a three-pixel tolerance, then crops to the master. Credit the Legacy Surveys / D. Lang (Perimeter Institute), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), [survey terms](https://www.legacysurvey.org/acknowledgment/). The archive measurements were reprojected, colour mapped and contrast adjusted. Other credits include the Legacy Surveys team, NASA/JPL-Caltech Spitzer, the SINGS team and NASA/IPAC IRSA.
+
+
+
+## Licence and credit for viewer data
+
+Keep the following credit visible and unaltered under the [Legacy Surveys terms](https://www.legacysurvey.org/acknowledgment/). The [CC BY 4.0 licence](https://creativecommons.org/licenses/by/4.0/) applies to the viewer data. Our CC0 dedication covers only our own processing.
+
+> Legacy Surveys / D. Lang (Perimeter Institute)
+
+Mind Margins registered and stretched the viewer data for a composite. See the field notes for the bands used.
+
+Independent RGB16 processing by Mind Margins. Reference images were used for visual comparison and framing only. The ZIP includes display-layer metadata, input URLs and checksums. Consult the original archive observations for quantitative use.
