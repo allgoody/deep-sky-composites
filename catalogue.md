@@ -147,6 +147,7 @@ Built by the workshop's `tools/publish.py`; do not edit by hand.
 | [DS-287 · Epsilon Indi Ab](objects/epsilon-indi-ab/README.md) | [webb-2-filters.png](objects/epsilon-indi-ab/webb-2-filters.png) | 168 × 168 | 0.1 MB | [preview](objects/epsilon-indi-ab/preview-webb-2-filters.jpg) |
 | [Lion Nebula (NGC 2392, formerly called the Eskimo Nebula) — our colour composite](objects/eskimo/README.md) | [webb-nircam-6-filters.png](objects/eskimo/webb-nircam-6-filters.png) | 3,455 × 3,455 | 4.0 MB | [preview](objects/eskimo/preview-webb-nircam-6-filters.jpg) |
 | [ESO 148-2](objects/eso-148-2/README.md) | [hubble-2-filters.png](objects/eso-148-2/hubble-2-filters.png) | 2,394 × 2,394 | 25.1 MB | [preview](objects/eso-148-2/preview-hubble-2-filters.jpg) |
+| [D170 · ESO 158G003](objects/eso-158g003/README.md) | [spitzer-legacy-6-filters.png](objects/eso-158g003/spitzer-legacy-6-filters.png) | 675 × 615 | 1.8 MB | [preview](objects/eso-158g003/preview-spitzer-legacy-6-filters.jpg) |
 | [ESO 239-IG002](objects/eso-239-ig002/README.md) | [hubble-2-filters.png](objects/eso-239-ig002/hubble-2-filters.png) | 3,253 × 3,253 | 31.7 MB | [preview](objects/eso-239-ig002/preview-hubble-2-filters.jpg) |
 | [ESO 255-7 (ESO 255-IG007)](objects/eso-255-7/README.md) | [hubble-2-filters.png](objects/eso-255-7/hubble-2-filters.png) | 2,692 × 2,692 | 24.9 MB | [preview](objects/eso-255-7/preview-hubble-2-filters.jpg) |
 | [ESO 286-19](objects/eso-286-19/README.md) | [hubble-2-filters.png](objects/eso-286-19/hubble-2-filters.png) | 2,392 × 2,392 | 17.0 MB | [preview](objects/eso-286-19/preview-hubble-2-filters.jpg) |
@@ -249,6 +250,7 @@ Built by the workshop's `tools/publish.py`; do not edit by hand.
 | [D123 · IC 3349](objects/ic-3349/README.md) | [webb-3-filters.png](objects/ic-3349/webb-3-filters.png) | 1,840 × 1,620 | 14.2 MB | [preview](objects/ic-3349/preview-webb-3-filters.jpg) |
 | [IC 335](objects/ic-335/README.md) | [hubble-2-filters.png](objects/ic-335/hubble-2-filters.png) | 3,820 × 966 | 15.0 MB | [preview](objects/ic-335/preview-hubble-2-filters.jpg) |
 | [D081 · IC 3363](objects/ic-3363/README.md) | [webb-3-filters.png](objects/ic-3363/webb-3-filters.png) | 1,840 × 1,790 | 16.3 MB | [preview](objects/ic-3363/preview-webb-3-filters.jpg) |
+| [D171 · IC 3381](objects/ic-3381/README.md) | [webb-3-filters.png](objects/ic-3381/webb-3-filters.png) | 1,820 × 1,600 | 14.0 MB | [preview](objects/ic-3381/preview-webb-3-filters.jpg) |
 | [D075 · IC 3383](objects/ic-3383/README.md) | [webb-3-filters.png](objects/ic-3383/webb-3-filters.png) | 1,840 × 1,620 | 14.9 MB | [preview](objects/ic-3383/preview-webb-3-filters.jpg) |
 | [D021 · IC 3388](objects/ic-3388/README.md) | [webb-3-filters.png](objects/ic-3388/webb-3-filters.png) | 1,840 × 1,700 | 15.5 MB | [preview](objects/ic-3388/preview-webb-3-filters.jpg) |
 | [D130 · IC 3392 (Hubble)](objects/ic-3392/README.md) | [hubble-5-filters.png](objects/ic-3392/hubble-5-filters.png) | 2,600 × 2,670 | 37.6 MB | [preview](objects/ic-3392/preview-hubble-5-filters.jpg) |
@@ -446,6 +448,7 @@ Built by the workshop's `tools/publish.py`; do not edit by hand.
 | [D142 · NGC 2090 (Webb)](objects/ngc-2090/README.md) | [webb-3-filters.png](objects/ngc-2090/webb-3-filters.png) | 3,410 × 1,720 | 30.6 MB | [preview](objects/ngc-2090/preview-webb-3-filters.jpg) |
 | [D155 · NGC 2108 (Hubble)](objects/ngc-2108/README.md) | [hubble-3-filters.png](objects/ngc-2108/hubble-3-filters.png) | 1,570 × 2,140 | 17.8 MB | [preview](objects/ngc-2108/preview-hubble-3-filters.jpg) |
 | [D053 · NGC 2154 (Hubble)](objects/ngc-2154/README.md) | [hubble-3-filters.png](objects/ngc-2154/hubble-3-filters.png) | 1,430 × 1,730 | 13.1 MB | [preview](objects/ngc-2154/preview-hubble-3-filters.jpg) |
+| [D172 · NGC 2203 (Hubble)](objects/ngc-2203/README.md) | [hubble-3-filters.png](objects/ngc-2203/hubble-3-filters.png) | 3,740 × 3,420 | 71.4 MB | [preview](objects/ngc-2203/preview-hubble-3-filters.jpg) |
 | [NGC 2207 and IC 2163](objects/ngc-2207-ic-2163/README.md) | [webb-miri-3-filters.png](objects/ngc-2207-ic-2163/webb-miri-3-filters.png) | 2,448 × 1,872 | 3.2 MB | [preview](objects/ngc-2207-ic-2163/preview-webb-miri-3-filters.jpg) |
 | [NGC 224 · a dust lane in Andromeda](objects/ngc-224/README.md) | [hubble-6-filters.png](objects/ngc-224/hubble-6-filters.png) | 3,680 × 2,180 | 45.2 MB | [preview](objects/ngc-224/preview-hubble-6-filters.jpg) |
 | [D006 · NGC 2276](objects/ngc-2276/README.md) | [hubble-5-filters.png](objects/ngc-2276/hubble-5-filters.png) | 3,760 × 4,030 | 72.7 MB | [preview](objects/ngc-2276/preview-hubble-5-filters.jpg) |
@@ -504,6 +507,7 @@ Built by the workshop's `tools/publish.py`; do not edit by hand.
 | [DS-493 · NGC 3582](objects/ngc-3582/README.md) | [vst-3-bands.png](objects/ngc-3582/vst-3-bands.png) | 2,880 × 3,200 | 42.8 MB | [preview](objects/ngc-3582/preview-vst-3-bands.jpg) |
 | [NGC 3597 / DS-152](objects/ngc-3597/README.md) | [hubble-4-filters.png](objects/ngc-3597/hubble-4-filters.png) | 548 × 424 | 1.2 MB | [preview](objects/ngc-3597/preview-hubble-4-filters.jpg) |
 | [NGC 3603 — our colour composite](objects/ngc-3603/README.md) | [hubble-5-filters.png](objects/ngc-3603/hubble-5-filters.png) | 3,407 × 3,038 | 11.6 MB | [preview](objects/ngc-3603/preview-hubble-5-filters.jpg) |
+| [D173 · NGC 3610 (Hubble)](objects/ngc-3610/README.md) | [hubble-5-filters.png](objects/ngc-3610/hubble-5-filters.png) | 2,190 × 1,980 | 19.8 MB | [preview](objects/ngc-3610/preview-hubble-5-filters.jpg) |
 | [NGC 362 – Hubble globular cluster](objects/ngc-362/README.md) | [hubble-5-filters.png](objects/ngc-362/hubble-5-filters.png) | 3,156 × 3,180 | 52.5 MB | [preview](objects/ngc-362/preview-hubble-5-filters.jpg) |
 | [D164 · NGC 3628](objects/ngc-3628/README.md) | [spitzer-legacy-6-filters.png](objects/ngc-3628/spitzer-legacy-6-filters.png) | 1,470 × 568 | 3.7 MB | [preview](objects/ngc-3628/preview-spitzer-legacy-6-filters.jpg) |
 | [NGC 3738 – Hubble ACS starburst portrait](objects/ngc-3738/README.md) | [hubble-3-filters.png](objects/ngc-3738/hubble-3-filters.png) | 3,995 × 3,774 | 65.0 MB | [preview](objects/ngc-3738/preview-hubble-3-filters.jpg) |
@@ -646,6 +650,7 @@ Built by the workshop's `tools/publish.py`; do not edit by hand.
 | [D150 · NGC 6553 (Hubble)](objects/ngc-6553/README.md) | [hubble-5-filters.png](objects/ngc-6553/hubble-5-filters.png) | 1,610 × 1,290 | 8.5 MB | [preview](objects/ngc-6553/preview-hubble-5-filters.jpg) |
 | [DS-330 · NGC 6559](objects/ngc-6559/README.md) | [vst-4-filters.png](objects/ngc-6559/vst-4-filters.png) | 3,738 × 3,600 | 70.7 MB | [preview](objects/ngc-6559/preview-vst-4-filters.jpg) |
 | [NGC 6565](objects/ngc-6565/README.md) | [hubble-3-filters.png](objects/ngc-6565/hubble-3-filters.png) | 654 × 478 | 1.4 MB | [preview](objects/ngc-6565/preview-hubble-3-filters.jpg) |
+| [D174 · NGC 6569 (Hubble)](objects/ngc-6569/README.md) | [hubble-5-filters.png](objects/ngc-6569/hubble-5-filters.png) | 2,892 × 1,952 | 29.1 MB | [preview](objects/ngc-6569/preview-hubble-5-filters.jpg) |
 | [D147 · NGC 6637 (Messier 69)](objects/ngc-6637/README.md) | [hubble-5-filters.png](objects/ngc-6637/hubble-5-filters.png) | 2,360 × 2,360 | 29.3 MB | [preview](objects/ngc-6637/preview-hubble-5-filters.jpg) |
 | [D084 · NGC 6644 (Hubble + Webb)](objects/ngc-6644/README.md) | [webb-hubble-6-bands.png](objects/ngc-6644/webb-hubble-6-bands.png) | 318 × 356 | 0.5 MB | [preview](objects/ngc-6644/preview-webb-hubble-6-bands.jpg) |
 | [NGC 6670](objects/ngc-6670/README.md) | [hubble-4-filters.png](objects/ngc-6670/hubble-4-filters.png) | 1,600 × 1,000 | 6.6 MB | [preview](objects/ngc-6670/preview-hubble-4-filters.jpg) |
@@ -709,6 +714,7 @@ Built by the workshop's `tools/publish.py`; do not edit by hand.
 | [DS-592 · Raspberry Nebula (Sh2-263)](objects/raspberry-nebula/README.md) | [wise-4-filters.png](objects/raspberry-nebula/wise-4-filters.png) | 1,680 × 1,680 | 12.2 MB | [preview](objects/raspberry-nebula/preview-wise-4-filters.jpg) |
 | [DS-503 · RCW 103](objects/rcw-103/README.md) | [chandra-only.png](objects/rcw-103/chandra-only.png) | 1,600 × 1,600 | 6.3 MB | [preview](objects/rcw-103/preview-chandra-only.jpg) |
 | [D013 · RCW 104](objects/rcw-104/README.md) | [wise-4-filters.png](objects/rcw-104/wise-4-filters.png) | 1,080 × 1,080 | 5.8 MB | [preview](objects/rcw-104/preview-wise-4-filters.jpg) |
+| [D169 · RCW 117](objects/rcw-117/README.md) | [spitzer-4-filters.png](objects/rcw-117/spitzer-4-filters.png) | 968 × 724 | 3.3 MB | [preview](objects/rcw-117/preview-spitzer-4-filters.jpg) |
 | [RCW 120](objects/rcw-120/README.md) | [eso-vst-3-filters.png](objects/rcw-120/eso-vst-3-filters.png) | 3,114 × 3,060 | 39.9 MB | [preview](objects/rcw-120/preview-eso-vst-3-filters.jpg) |
 | [D085 · RCW 122](objects/rcw-122/README.md) | [wise-msx-6-filters.png](objects/rcw-122/wise-msx-6-filters.png) | 832 × 832 | 3.3 MB | [preview](objects/rcw-122/preview-wise-msx-6-filters.jpg) |
 | [D109 · RCW 36](objects/rcw-36/README.md) | [wise-msx-6-filters.png](objects/rcw-36/wise-msx-6-filters.png) | 1,728 × 1,728 | 11.4 MB | [preview](objects/rcw-36/preview-wise-msx-6-filters.jpg) |
